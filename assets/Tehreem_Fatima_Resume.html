@@ -1,0 +1,226 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tehreem Fatima — Resume</title>
+  <style>
+    :root {
+      --primary: #417369;
+      --text: #1E293B;
+      --muted: #64748B;
+      --border: #E2E8F0;
+      --bg: #FFFFFF;
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      color: var(--text);
+      background: var(--bg);
+      line-height: 1.6;
+      padding: 2.5rem;
+      max-width: 850px;
+      margin: 0 auto;
+    }
+    header {
+      display: flex;
+      gap: 1.5rem;
+      align-items: center;
+      border-bottom: 2px solid var(--primary);
+      padding-bottom: 1.5rem;
+      margin-bottom: 1.8rem;
+    }
+    .avatar {
+      width: 90px;
+      height: 90px;
+      border-radius: 50%;
+      object-fit: cover;
+      border: 3px solid var(--primary);
+    }
+    h1 { font-size: 1.8rem; color: var(--primary); letter-spacing: -0.02em; }
+    .subtitle { font-size: 1.05rem; font-weight: 600; color: var(--text); margin-bottom: 0.3rem; }
+    .contacts { font-size: 0.88rem; color: var(--muted); display: flex; flex-wrap: wrap; gap: 1rem; }
+    .contacts a { color: var(--primary); text-decoration: none; }
+    section { margin-bottom: 1.6rem; }
+    h2 {
+      font-size: 1.15rem;
+      text-transform: uppercase;
+      letter-spacing: 0.05em;
+      color: var(--primary);
+      border-bottom: 1px solid var(--border);
+      padding-bottom: 0.35rem;
+      margin-bottom: 0.8rem;
+    }
+    .item { margin-bottom: 1rem; }
+    .item-header { display: flex; justify-content: space-between; font-weight: 700; font-size: 0.98rem; }
+    .item-sub { font-size: 0.9rem; color: var(--primary); font-weight: 600; margin-bottom: 0.25rem; }
+    ul { padding-left: 1.25rem; font-size: 0.9rem; }
+    li { margin-bottom: 0.3rem; }
+    .skills-block { font-size: 0.92rem; line-height: 1.7; }
+    .skills-block strong { color: var(--text); }
+    .badge { display: inline-block; background: #E6F0ED; color: var(--primary); padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 700; }
+    .btn-print {
+      display: inline-block;
+      margin-bottom: 1.5rem;
+      padding: 0.6rem 1.2rem;
+      background: var(--primary);
+      color: #fff;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      font-size: 0.9rem;
+      cursor: pointer;
+      border: none;
+    }
+    @media print {
+      .btn-print { display: none; }
+      body { padding: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <button class="btn-print" onclick="window.print()">🖨️ Print or Save as PDF</button>
+
+  <header>
+    <img src="profile.jpeg" alt="Tehreem Fatima" class="avatar" onerror="this.style.display='none'">
+    <div>
+      <h1>TEHREEM FATIMA</h1>
+      <div class="subtitle">Software Engineer • Web & Mobile App Developer</div>
+      <div class="contacts">
+        <span>✉️ fatimatehreem2005@gmail.com</span>
+        <span>💻 <a href="https://github.com/tehreemfatima2005" target="_blank">github.com/tehreemfatima2005</a></span>
+        <span>🔗 <a href="https://www.linkedin.com/in/tehreem-fatima-b85a98349" target="_blank">linkedin.com/in/tehreem-fatima-b85a98349</a></span>
+      </div>
+    </div>
+  </header>
+
+  <section>
+    <h2>Professional Summary</h2>
+    <p style="font-size: 0.92rem;">
+      Dedicated Software Engineering undergraduate with a strong foundation in responsive web development (HTML5, CSS3, Bootstrap, Tailwind, TypeScript) and Android mobile application engineering using Flutter & Dart. Proficient in relational database design with PostgreSQL, clean software architectures, and applied AI tools. Holds the Google AI Professional Certificate and currently pursuing Google Cybersecurity.
+    </p>
+  </section>
+
+  <section>
+    <h2>Education</h2>
+    <div class="item">
+      <div class="item-header">
+        <span>Bachelor of Science in Software Engineering (BSSE)</span>
+        <span>Undergraduate • In Progress</span>
+      </div>
+      <div class="item-sub">University of Sindh, Jamshoro — Faculty of Engineering & Technology (FET)</div>
+      <p style="font-size: 0.88rem; color: var(--muted); margin-top: 0.2rem;">
+        Relevant Coursework: Web Engineering, Mobile Application Development, Database Systems, Object-Oriented Software Engineering, Data Structures & Algorithms, Software Quality Assurance, Parallel & Distributed Computing Basics.
+      </p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications & Professional Credentials</h2>
+    <div class="item">
+      <div class="item-header">
+        <span>Google AI Professional Certificate <span class="badge">Verified Credential</span></span>
+        <span>Coursera • Sep 2026</span>
+      </div>
+      <div class="item-sub">Google Career Certificates (Verification: coursera.org/verify/professional-cert/KF1U396GWSE6)</div>
+      <ul style="margin-top: 0.3rem;">
+        <li>Completed 7 comprehensive courses: AI Fundamentals, AI for Brainstorming & Planning, AI for Research & Insights, AI for Writing & Communicating, AI for Content Creation, AI for Data Analysis, and AI for App Building.</li>
+        <li>Demonstrated applied prompt engineering, data analysis, custom AI solutions, and built a portfolio of 20+ AI artifacts.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span>Google Cybersecurity Professional Certificate <span class="badge" style="background:#FFF3E0;color:#B45309;">In Progress</span></span>
+        <span>Google Career Certificates</span>
+      </div>
+      <p style="font-size: 0.88rem; color: var(--muted);">Currently advancing through hands-on cybersecurity modules, network defense, threat models, and security principles.</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Technical Skills</h2>
+    <div class="skills-block">
+      <p><strong>Languages:</strong> Dart, JavaScript (ES6+), TypeScript, Python, C++, SQL, HTML5, CSS3</p>
+      <p><strong>Web & Mobile:</strong> Flutter (Android), Bootstrap 5, Tailwind CSS, Responsive Design, React.js (Basics)</p>
+      <p><strong>Databases:</strong> PostgreSQL, SQLite, MySQL, LocalStorage API</p>
+      <p><strong>PDC Basics:</strong> Parallel & Distributed Computing Basics, Multithreading, OpenMP Fundamentals, Client-Server</p>
+      <p><strong>Tools:</strong> Git, GitHub, VS Code, Android Studio, Figma, Chrome DevTools, Linux (Ubuntu), Windows</p>
+    </div>
+  </section>
+
+  <section>
+    <h2>Featured Projects</h2>
+    
+    <div class="item">
+      <div class="item-header">
+        <span>QR Code Scanner App</span>
+        <span>Mobile & Web Application</span>
+      </div>
+      <div class="item-sub">Flutter, Dart, JavaScript, Camera API, Local Storage</div>
+      <ul>
+        <li>Engineered a privacy-centric QR code scanning and generation utility with real-time camera decoding.</li>
+        <li>Implemented URL safety previews, instant clipboard actions, and persistent offline scan history caching.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span>Secure Vault (In Active Development)</span>
+        <span>Security & Credential Utility</span>
+      </div>
+      <div class="item-sub">Python, PostgreSQL, TypeScript, Cryptography (AES-256)</div>
+      <ul>
+        <li>Designing an encrypted credential storage manager utilizing master-key derivation (PBKDF2) and AES-256-GCM authenticated encryption.</li>
+        <li>Structured relational PostgreSQL database schemas with automated in-memory clipboard wipe for protection.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span>FET Website — Faculty of Engineering & Technology Portal</span>
+        <span>Academic Web Platform</span>
+      </div>
+      <div class="item-sub">HTML5, CSS3, Bootstrap 5, JavaScript</div>
+      <ul>
+        <li>Developed a mobile-first, accessible academic web portal for department overviews, syllabus outlines, and announcements.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span>Task Manager App</span>
+        <span>Mobile & Web Application</span>
+      </div>
+      <div class="item-sub">Flutter, Dart, JavaScript, Local Storage</div>
+      <ul>
+        <li>Built an intuitive task management app featuring priority status tags (High, Medium, Low) and local persistence.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span>Restaurant Website (UI/UX)</span>
+        <span>Dining & Booking Platform</span>
+      </div>
+      <div class="item-sub">HTML5, CSS3, Bootstrap, UI/UX Design</div>
+      <ul>
+        <li>Crafted an interactive dining site with categorized digital menus, price cards, and a table reservation booking form.</li>
+      </ul>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span>Interactive Analog Clock</span>
+        <span>Mathematical Web Logic</span>
+      </div>
+      <div class="item-sub">JavaScript (ES6+), CSS3 Transforms, SVG</div>
+      <ul>
+        <li>Programmed fluid trigonometric degree rotation (360°/12h, 360°/60m, 360°/60s) synchronized with system time.</li>
+      </ul>
+    </div>
+  </section>
+
+</body>
+</html>

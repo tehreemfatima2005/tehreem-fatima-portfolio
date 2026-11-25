@@ -155,7 +155,7 @@ const projectData = {
     ],
     techStack: ["Flutter / Dart", "JavaScript", "HTML5", "CSS3", "Local Storage"],
     liveDemo: "#",
-    github: "https://github.com/tehreemfatima"
+    github: "https://github.com/tehreemfatima2005"
   },
   fetwebsite: {
     title: "FET Website — Faculty of Engineering & Technology",
@@ -172,7 +172,7 @@ const projectData = {
     ],
     techStack: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Responsive Design"],
     liveDemo: "#",
-    github: "https://github.com/tehreemfatima"
+    github: "https://github.com/tehreemfatima2005"
   },
   restaurantui: {
     title: "Restaurant Website (UI/UX)",
@@ -189,7 +189,7 @@ const projectData = {
     ],
     techStack: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Figma to Code"],
     liveDemo: "#",
-    github: "https://github.com/tehreemfatima"
+    github: "https://github.com/tehreemfatima2005"
   },
   securevault: {
     title: "Secure Vault (In Active Development)",
@@ -206,7 +206,7 @@ const projectData = {
     ],
     techStack: ["Python", "PostgreSQL", "TypeScript", "Cryptography / AES", "CSS3"],
     liveDemo: "#",
-    github: "https://github.com/tehreemfatima"
+    github: "https://github.com/tehreemfatima2005"
   },
   analogclock: {
     title: "Interactive Analog Clock",
@@ -223,24 +223,24 @@ const projectData = {
     ],
     techStack: ["JavaScript (ES6+)", "CSS3 Transforms", "HTML5", "Vector SVG"],
     liveDemo: "#",
-    github: "https://github.com/tehreemfatima"
+    github: "https://github.com/tehreemfatima2005"
   },
-  parallelmatrix: {
-    title: "Parallel Matrix Multiplication & Benchmark",
-    category: "Parallel & Distributed Computing (PDC)",
-    imageMock: "Parallel Benchmark Engine",
-    description: "An academic PDC laboratory project implementing multithreaded matrix multiplication using OpenMP in C++, measuring cache locality speedup and demonstrating Amdahl's Law scaling.",
-    problem: "Large matrix operations (1024x1024 and beyond) incur high latencies and cache misses when executed on a single thread, failing to exploit multi-core CPU hardware.",
-    solution: "Engineered a multithreaded matrix multiplication tool with OpenMP pragma loop scheduling, loop interchange (ikj) for cache locality, and runtime thread benchmarking.",
+  qrcodescanner: {
+    title: "QR Code Scanner App",
+    category: "Mobile & Web Application",
+    imageMock: "QR Scanner Engine",
+    description: "A fast, privacy-focused QR code scanning and generation utility with real-time camera feed detection, URL preview safety checks, and offline scan history.",
+    problem: "Many QR scanner utilities are bloated with ads, require invasive permissions, or compromise user privacy when scanning links.",
+    solution: "Engineered a lightweight, client-side QR scanner with instant camera frame decoding, safe URL validation, and local storage history caching.",
     highlights: [
-      "Achieved 3.4x speedup on 4 CPU cores for 1024x1024 double-precision matrices",
-      "Optimized CPU cache memory access patterns through loop reordering (ikj)",
-      "Benchmarked speedup curves, thread scalability, and Amdahl's Law limits",
-      "Authored clean PDC lab documentation and performance analysis report"
+      "Sub-second camera feed QR code recognition and image upload decode",
+      "Built-in custom QR code generator with downloadable high-res codes",
+      "Persistent local storage for scan history with one-tap clipboard copy",
+      "Zero intrusive permissions and 100% offline-capable processing"
     ],
-    techStack: ["C++", "OpenMP", "Multithreading", "Concurrency", "Linux / GCC"],
+    techStack: ["Flutter / Dart", "JavaScript", "HTML5 Canvas", "Camera API", "Local Storage"],
     liveDemo: "#",
-    github: "https://github.com/tehreemfatima"
+    github: "https://github.com/tehreemfatima20052005"
   }
 };
 
@@ -292,7 +292,7 @@ function initModals() {
   const downloadResumeBtn = document.getElementById('download-resume-btn');
   if (downloadResumeBtn) {
     downloadResumeBtn.addEventListener('click', () => {
-      window.print();
+      showToast("Downloading Tehreem Fatima's Resume...", "success");
     });
   }
 }

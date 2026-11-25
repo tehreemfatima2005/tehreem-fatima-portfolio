@@ -1,49 +1,49 @@
 # Professional IT Portfolio Development & Web Deployment
-### University of Sindh, Jamshoro • Department of Software Engineering
-**Course:** Parallel and Distributed Computing (PDC)  
+### Tehreem Fatima — Software Engineer • Web & Mobile App Developer
 **Student Name:** Tehreem Fatima  
-**Degree Program:** Bachelor of Science in Software Engineering (BSSE)  
+**Degree Program:** Bachelor of Science in Software Engineering (BSSE) • Undergraduate (In Progress)  
 **Academic Institution:** Faculty of Engineering & Technology (FET), University of Sindh, Jamshoro  
+**GitHub Profile:** [github.com/tehreemfatima2005](https://github.com/tehreemfatima2005)  
+**Contact Email:** [fatimatehreem2005@gmail.com](mailto:fatimatehreem2005@gmail.com)  
+**LinkedIn:** [linkedin.com/in/tehreem-fatima-b85a98349](https://www.linkedin.com/in/tehreem-fatima-b85a98349)  
 
 ---
 
 ## 📌 Project Overview
 
-This repository contains the complete, responsive, and standards-compliant personal IT portfolio website developed by **Tehreem Fatima**, strictly adhering to the requirements outlined in the **Department of Software Engineering (University of Sindh, Jamshoro)** guidelines for the course *Parallel and Distributed Computing (PDC)*.
+This repository contains the complete, responsive, accessible, and lightweight personal portfolio website for **Tehreem Fatima**. 
 
-The portfolio establishes a credible IT professional identity, presents authentic academic and practical projects, highlights core competencies in **Parallel & Distributed Computing**, **Web Engineering**, and **Mobile Application Development (Flutter/Dart)**, and is structured for continuous deployment via **GitHub** and **Vercel / Netlify**.
-
----
-
-## 📋 Complete Alignment with Mandatory Portfolio Sections (01 to 14)
-
-This website addresses **all 14 required sections** specified in the assignment document:
-
-| Section # | Portfolio Section | Implemented Content & Highlights |
-|---|---|---|
-| **01** | **Home / Hero** | Full name (*Tehreem Fatima*), professional headline (*Software Engineer • Web & App Developer*), introduction, profile portrait (`assets/profile.jpeg`), quick call-to-actions, and social links. |
-| **02** | **About Me** | Brief professional biography, undergraduate motivation at University of Sindh (FET), interests in parallel algorithms and mobile systems, strengths, and career trajectory. |
-| **03** | **Career Objective** | Concise professional objective statement highlighting aspirations in high-concurrency distributed systems, responsive web architectures, and mobile applications. |
-| **04** | **Education** | BS Software Engineering (BSSE) at University of Sindh, Jamshoro (FET), program duration (2022 – Present), and course highlights (PDC, Data Structures, DBMS, Web Engineering, SQA). |
-| **05** | **Technical Skills** | 7 organized skill categories: Programming Languages, Frameworks, Databases, Parallel Programming Tools (OpenMP, pthreads, multithreading), Distributed Systems (Client-Server, WebSockets, REST), Operating Systems (Linux, Windows), and Developer Tools (Git, VS Code). |
-| **06** | **Projects Portfolio** | Six detailed academic and practical projects (Task Manager App, FET Academic Web Portal, Restaurant UI/UX, Secure Vault, Interactive Analog Clock, Parallel Matrix Benchmark) with problem statements, solutions, tech stacks, and links. |
-| **07** | **Project Case Studies** | Two deep-dive architectural case studies (*Secure Vault* and *Parallel Matrix Benchmark with OpenMP*) documenting Role, Process, Implementation Choices, Challenges, and Measurable Outcomes. |
-| **08** | **Experience / Training** | Labeled as *"Academic Experience & Technical Training"* reflecting authentic undergraduate laboratory practice, technical workshops, and self-directed open-source development. |
-| **09** | **Certifications & Courses** | Verified coursework and credentials in Parallel & Distributed Computing, Web Engineering, Flutter Mobile Development, PostgreSQL Relational Databases, Python, and Git. |
-| **10** | **Achievements & Awards** | Authentic academic standing in the Department of Software Engineering, PDC Course Portfolio Selection, and FET Web Portal commendation. |
-| **11** | **Resume / CV** | Prominent callout with clearly labeled buttons to view the interactive formatted CV modal and to download/print a clean PDF copy (`window.print()`). |
-| **12** | **GitHub & Professional Profiles** | Direct links to GitHub (`@tehreemfatima`), LinkedIn profile, and University of Sindh academic portal. |
-| **13** | **Contact Section** | Functional contact form with client-side validation, direct professional email link (`fatimatehreem2005@gmail.com`), one-click email copy button, and Jamshoro location. |
-| **14** | **Navigation & Footer** | Sticky responsive navbar, accessible skip links, mobile menu, quick section jump links, social icons, copyright notice, and University of Sindh attribution. |
+The portfolio establishes a credible IT identity, presenting authentic academic and practical projects, highlighting core competencies in **Responsive Web Engineering (HTML5, CSS3, Bootstrap 5, TypeScript)**, **Android Mobile Application Development (Flutter & Dart)**, **Relational Databases (PostgreSQL)**, and **Verified Credentials (Google AI Professional Certificate)**.
 
 ---
 
-## 🛠️ Technology Stack & Engineering Standards
+## 📋 Portfolio Sections Overview
 
-- **Frontend Core:** Semantic HTML5, Modern CSS3 (CSS Custom Properties, Flexbox, CSS Grid), Vanilla ES6+ JavaScript.
-- **Styling Architecture:** Soft, professional color palette (calming sage, slate navy, warm cream, soft charcoal dark mode) designed for high readability and low contrast fatigue.
-- **Accessibility & UX:** Semantic landmark elements (`<header>`, `<nav>`, `<main>`, `<section>`, `<footer>`), ARIA attributes, keyboard-navigable dialogs, and high-contrast color ratios.
-- **Zero Build Dependencies:** Native browser compatibility without bloated bundlers or node_modules overhead. Fast first contentful paint (FCP) and optimal lighthouse performance.
+| Section | Content & Key Highlights |
+|---|---|
+| **Home / Hero** (`#hero`) | Full name, professional headline, personal avatar ([profile.jpeg](assets/profile.jpeg)), focus tags, explore buttons, and social channels. |
+| **About Me** (`#about`) | Professional biography, engineering motivation, core focus in responsive web & Android mobile development, and interactive config code cards. |
+| **Career Objective** (`#objective`) | Concise statement of career goals, focusing on responsive web engineering, Android mobile apps with Flutter, and applied software systems. |
+| **Education** (`#education`) | BS in Software Engineering (BSSE) at the University of Sindh, Jamshoro (FET) — Undergraduate (In Progress). Core coursework highlights: Web Engineering, Mobile Development, DBMS, Data Structures, OOP, and PDC Basics. |
+| **Technical Skills** (`#skills`) | Languages (Dart, JS, TS, Python, C++, SQL, HTML5, CSS3), Frameworks (Flutter for Android, Bootstrap 5, Tailwind, React Basics), Databases (PostgreSQL, SQLite, MySQL), PDC Basics, OS (Linux, Windows), and Tools (Git, GitHub, VS Code, Android Studio, Figma, Chrome DevTools). |
+| **Projects Portfolio** (`#projects`) | Six featured practical projects: Task Manager App, FET Academic Web Portal, Restaurant Website (UI/UX), Secure Vault, Interactive Analog Clock, and QR Code Scanner App. |
+| **Project Case Studies** (`#case-studies`) | Two deep-dive architectural case studies (*Secure Vault* and *QR Code Scanner App*) documenting Role, Process, Implementation Choices, Challenges, and Concrete Outcomes. |
+| **Experience / Training** (`#experience`) | Academic experience in university software laboratories, web & mobile technical workshops, and self-directed GitHub open-source practice. |
+| **Certifications & Courses** (`#certifications`) | Featured: **Google AI Professional Certificate** (Coursera verified credential covering all 7 courses: AI Fundamentals, Brainstorming, Research, Writing, Content Creation, Data Analysis, and App Building) and **Google Cybersecurity Professional Certificate** (In Progress). |
+| **Achievements & Awards** (`#awards`) | Google AI credential completion, Google Cybersecurity enrollment, departmental academic standing, and practical project design recognitions. |
+| **Resume / CV** (`#resume`) | In-browser interactive CV viewer modal, direct file download button for `Tehreem_Fatima_Resume.html`, and instant Print to PDF action. |
+| **GitHub & Profiles** (`#profiles`) | Direct links to GitHub (`@tehreemfatima2005`), LinkedIn, and direct email communication. |
+| **Contact Section** (`#contact`) | Functional client-side validated form, direct mailto link, 1-click email clipboard copy with toast feedback. |
+| **Navigation & Footer** (`#footer`) | Responsive sticky navigation bar, mobile menu, clean and minimal footer copyright and social channel links. |
+
+---
+
+## 🛠️ Technology Stack & Architecture
+
+- **Frontend Core:** Pure Semantic HTML5, Modern CSS3 (Custom Properties, CSS Grid, Flexbox), Vanilla JavaScript (ES6+).
+- **Design System:** Soft, professional color palette (calming sage, slate navy, warm cream, soft charcoal dark mode) designed for high readability without visual fatigue.
+- **Accessibility:** ARIA attributes, semantic landmarks, keyboard-friendly navigation, high-contrast ratios.
+- **Zero Build Overhead:** No node_modules, bundlers, or compilation steps needed. Run directly in any modern browser.
 
 ---
 
@@ -52,118 +52,68 @@ This website addresses **all 14 required sections** specified in the assignment 
 ```
 tehreem-fatima-portfolio/
 │
-├── index.html          # All 14 mandatory sections with semantic markup & ARIA accessibility
-├── styles.css          # Design tokens, responsive grids, light/dark themes, print media queries
-├── app.js              # Theme manager, scroll-spy, filter engine, modal dialogs, form validation
-├── README.md           # Documentation, deployment workflows, and submission checklist
+├── index.html                           # Main portfolio page containing all 14 structured sections
+├── styles.css                           # Design tokens, responsive grids, soft light & dark themes
+├── app.js                               # Interactivity (theme toggle, filter, modal data, copy, toasts)
+├── README.md                            # Documentation and deployment guide
 └── assets/
-    └── profile.jpeg    # Verified professional profile photograph
+    ├── profile.jpeg                     # Professional portrait photograph
+    └── Tehreem_Fatima_Resume.html       # Standalone, clean downloadable resume document
 ```
 
 ---
 
 ## 🚀 Step-by-Step Publishing & Deployment Guide
 
-This guide follows the official **4-step deployment workflow** from the assignment guidelines:
-
-```
-[01 PLAN & BUILD]  ➔  [02 PUSH TO GITHUB]  ➔  [03 CONNECT & DEPLOY]  ➔  [04 TEST & SUBMIT]
-```
-
-### Step 1: Local Testing & Preview
-To run and preview the website locally on your computer:
-
+### Step 1: Local Preview
+To preview locally:
+- Simply double-click [`index.html`](index.html) to open in your browser, or:
 ```bash
-# Navigate to the project root directory
 cd c:\Users\fatim\Downloads\tehreem-fatima-portfolio
-
-# Launch Python's built-in lightweight HTTP server
 python -m http.server 8000
 ```
-Open your browser and navigate to: **`http://localhost:8000`**
+Then visit: `http://localhost:8000`
 
 ---
 
-### Step 2: Push Source Code to a Public GitHub Repository
+### Step 2: Push to GitHub
 
-1. **Initialize Git and Commit Files:**
-   ```bash
-   git init
-   git add .
-   git commit -m "feat: complete 14 mandatory portfolio sections for University of Sindh PDC assignment"
-   ```
+1. Open your terminal in the portfolio directory:
+```bash
+cd c:\Users\fatim\Downloads\tehreem-fatima-portfolio
+git add .
+git commit -m "Update portfolio: updated credentials, QR scanner project, Figma, and clean layout"
+```
 
-2. **Create a Public GitHub Repository:**
-   - Log into [GitHub](https://github.com).
-   - Click **New Repository**.
-   - Set the repository name to `tehreem-fatima-portfolio`.
-   - Ensure the visibility is set to **Public**.
-   - Do *not* initialize with a README (this repository already includes one).
-
-3. **Link and Push:**
-   ```bash
-   git branch -M main
-   git remote add origin https://github.com/tehreemfatima/tehreem-fatima-portfolio.git
-   git push -u origin main
-   ```
+2. Link to your GitHub repository and push:
+```bash
+git branch -M main
+git remote add origin https://github.com/tehreemfatima2005/tehreem-fatima-portfolio.git
+git push -u origin main
+```
 
 ---
 
-### Step 3: Connect & Deploy on Vercel or Netlify
+### Step 3: Deploy on Vercel or Netlify
 
-#### Option A: Deploy with Vercel (Recommended)
-1. Navigate to [vercel.com](https://vercel.com) and sign in using your GitHub account.
-2. Click **Add New…** ➔ **Project**.
-3. Under **Import Git Repository**, select `tehreem-fatima-portfolio`.
-4. In the configuration window:
-   - **Framework Preset:** `Other` (plain HTML/CSS/JS).
-   - **Root Directory:** `./`
-   - **Build Command:** *(Leave blank)*
-   - **Output Directory:** *(Leave blank)*
-5. Click **Deploy**. Vercel will build and assign a permanent live public URL (e.g., `https://tehreem-fatima-portfolio.vercel.app`).
+#### Deploy with Vercel (Recommended):
+1. Sign in to [vercel.com](https://vercel.com) using your GitHub account.
+2. Click **Add New...** ➔ **Project**.
+3. Select your repository `tehreem-fatima-portfolio`.
+4. Leave settings as default (Framework: `Other`, Root: `./`).
+5. Click **Deploy**. Vercel will give you a live URL (e.g. `https://tehreem-fatima-portfolio.vercel.app`).
 
-#### Option B: Deploy with Netlify
-1. Log into [netlify.com](https://netlify.com) using your GitHub account.
-2. Click **Add new site** ➔ **Import an existing project**.
-3. Select **GitHub** and authorize access to `tehreem-fatima-portfolio`.
-4. Leave build settings default (Publish directory: `.`).
-5. Click **Deploy site**. Netlify will provision an SSL certificate and provide your live link.
+#### Deploy with Netlify:
+1. Log into [netlify.com](https://netlify.com) with GitHub.
+2. Select **Add new site** ➔ **Import an existing project**.
+3. Authorize GitHub, select `tehreem-fatima-portfolio`, and click **Deploy site**.
 
 ---
 
-### Step 4: Test in Private/Incognito Window & Submit
+## 📬 Verified Profile & Contact Links
 
-Verify the following before submitting:
-1. Open an **Incognito / Private Browsing window** in Chrome or Edge.
-2. Visit the live deployed URL:
-   - Check that all 14 sections render cleanly with the soft theme.
-   - Test the soft dark mode / light mode toggle button.
-   - Verify that `assets/profile.jpeg` loads properly.
-   - Click project "Case Study" buttons to test interactive detail modals.
-   - Click "View Interactive CV" and test the "Download / Print PDF" button.
-   - Verify that the contact form displays real-time validation upon submit.
-   - Click the "Copy" email button and confirm the toast notification.
-
----
-
-## ✅ Portfolio Quality Checklist
-
-All checklist requirements from Section 4 of the assignment document are fully satisfied:
-
-- [x] **Professional content is accurate and all 14 required sections are addressed.**
-- [x] **At least three projects are presented with meaningful details** (6 projects included with problem, solution, tech stack, and links).
-- [x] **CV is accessible; navigation, images, and links are working.**
-- [x] **Portfolio is readable and responsive on mobile, tablet, and desktop screens.**
-- [x] **Public GitHub repository includes complete source code and this explanatory README.md.**
-- [x] **Vercel or Netlify deployment is live and connected via Git integration.**
-- [x] **Both URLs have been verified in a private/incognito browser window.**
-
----
-
-## 📬 Final Submission Links
-
-- **GitHub Repository URL:** `https://github.com/tehreemfatima/tehreem-fatima-portfolio`
-- **Live Production Website URL:** `https://tehreem-fatima-portfolio.vercel.app` *(or Netlify equivalent)*
-
----
-*Developed with academic dedication for Parallel and Distributed Computing (PDC), Department of Software Engineering, Faculty of Engineering & Technology (FET), University of Sindh, Jamshoro.*
+- **GitHub Repository:** [https://github.com/tehreemfatima2005/tehreem-fatima-portfolio](https://github.com/tehreemfatima2005/tehreem-fatima-portfolio)
+- **GitHub Profile:** [https://github.com/tehreemfatima2005](https://github.com/tehreemfatima2005)
+- **LinkedIn Profile:** [https://www.linkedin.com/in/tehreem-fatima-b85a98349](https://www.linkedin.com/in/tehreem-fatima-b85a98349)
+- **Google AI Certificate Verification:** [coursera.org/verify/professional-cert/KF1U396GWSE6](https://coursera.org/verify/professional-cert/KF1U396GWSE6)
+- **Email:** [fatimatehreem2005@gmail.com](mailto:fatimatehreem2005@gmail.com)

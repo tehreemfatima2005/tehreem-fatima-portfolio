@@ -296,6 +296,17 @@ img {
   box-shadow: 0 4px 12px var(--primary-glow);
 }
 
+.logo-avatar {
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 2px solid var(--primary);
+  box-shadow: 0 2px 8px var(--primary-glow);
+  display: block;
+  flex-shrink: 0;
+}
+
 .brand-text {
   display: flex;
   flex-direction: column;
