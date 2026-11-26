@@ -140,6 +140,24 @@ function initProjectFilters() {
    4. Modals (Project Details & Resume Viewer)
    ========================================================================== */
 const projectData = {
+  projecttracker: {
+    title: "AI-Enabled Project Tracking & Information Management System",
+    category: "AI & Project Management Platform",
+    imageMock: "AI Project Tracking Engine",
+    role: "Project Manager (Team Lead)",
+    description: "An AI-enabled enterprise project tracking and management platform featuring automated progress tracking, Earned Value Management (EVM: SPI/CPI/EAC), and machine learning predictive models for schedule delay and budget overrun forecasting.",
+    problem: "Manual, paper-based project tracking creates severe lack of visibility, delayed status reports, and absence of early warning indicators for cost overruns and project schedule slippages.",
+    solution: "Engineered a centralized tracking platform with Role-Based Access Control (RBAC), milestone progress calculation, automated EVM calculations, and machine learning models for early delay prediction and what-if scenario simulations.",
+    highlights: [
+      "Led a 4-member engineering team as Project Manager, authoring the Project Charter, 28-requirement SRS, WBS, and Gantt schedule",
+      "Designed Earned Value Management (EVM) equations: EV = % Completion × BAC, SPI = EV / PV, CPI = EV / AC, EAC = BAC / CPI",
+      "Directed development of AI predictive delay models (Random Forest / XGBoost) and What-If scenario simulations",
+      "Architected Role-Based Access Control (RBAC: Admin, PM, Officer, Auditor) and complete audit logging"
+    ],
+    techStack: ["Python (Flask)", "React.js", "PostgreSQL", "Scikit-Learn", "EVM Analytics", "Chart.js"],
+    liveDemo: "#",
+    github: "https://github.com/tehreemfatima2005"
+  },
   taskmanager: {
     title: "Task Manager App",
     category: "Mobile & Web Application",
@@ -313,7 +331,12 @@ function closeAllModals() {
 
 function populateProjectModal(data) {
   document.getElementById('modal-project-title').textContent = data.title;
-  document.getElementById('modal-project-category').textContent = data.category;
+  const categoryElem = document.getElementById('modal-project-category');
+  if (data.role) {
+    categoryElem.innerHTML = `${data.category} &nbsp;•&nbsp; <span style="background:rgba(217,119,6,0.14);color:#d97706;padding:2px 8px;border-radius:12px;font-weight:700;">Role: ${data.role}</span>`;
+  } else {
+    categoryElem.textContent = data.category;
+  }
   document.getElementById('modal-project-desc').textContent = data.description;
   document.getElementById('modal-project-problem').textContent = data.problem;
   document.getElementById('modal-project-solution').textContent = data.solution;
