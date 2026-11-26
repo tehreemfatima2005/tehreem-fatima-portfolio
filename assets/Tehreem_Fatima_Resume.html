@@ -59,35 +59,50 @@
     .skills-block { font-size: 0.92rem; line-height: 1.7; }
     .skills-block strong { color: var(--text); }
     .badge { display: inline-block; background: #E6F0ED; color: var(--primary); padding: 0.15rem 0.5rem; border-radius: 4px; font-size: 0.75rem; font-weight: 700; }
-    .btn-print {
-      display: inline-block;
+    .actions-bar {
+      display: flex;
+      gap: 1rem;
       margin-bottom: 1.5rem;
+    }
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
       padding: 0.6rem 1.2rem;
-      background: var(--primary);
-      color: #fff;
-      text-decoration: none;
       border-radius: 6px;
       font-weight: 600;
       font-size: 0.9rem;
       cursor: pointer;
-      border: none;
+      text-decoration: none;
+      transition: opacity 0.2s;
     }
+    .btn-primary { background: var(--primary); color: #fff; border: none; }
+    .btn-outline { background: #fff; color: var(--primary); border: 1.5px solid var(--primary); }
+    .btn:hover { opacity: 0.9; }
     @media print {
-      .btn-print { display: none; }
+      .actions-bar { display: none; }
       body { padding: 0; }
     }
   </style>
 </head>
 <body>
 
-  <button class="btn-print" onclick="window.print()">🖨️ Print or Save as PDF</button>
+  <div class="actions-bar">
+    <a href="Tehreem_Fatima_Resume.pdf" download="Tehreem_Fatima_Resume.pdf" class="btn btn-primary">
+      📥 Download PDF Resume
+    </a>
+    <button class="btn btn-outline" onclick="window.print()">
+      🖨️ Print Document
+    </button>
+  </div>
 
   <header>
     <img src="profile.jpeg" alt="Tehreem Fatima" class="avatar" onerror="this.style.display='none'">
     <div>
       <h1>TEHREEM FATIMA</h1>
-      <div class="subtitle">Software Engineer • Web & Mobile App Developer</div>
+      <div class="subtitle">Software Engineering Student | Flutter & Web Developer</div>
       <div class="contacts">
+        <span>📍 Jamshoro, Sindh, Pakistan</span>
         <span>✉️ fatimatehreem2005@gmail.com</span>
         <span>💻 <a href="https://github.com/tehreemfatima2005" target="_blank">github.com/tehreemfatima2005</a></span>
         <span>🔗 <a href="https://www.linkedin.com/in/tehreem-fatima-b85a98349" target="_blank">linkedin.com/in/tehreem-fatima-b85a98349</a></span>
@@ -96,143 +111,129 @@
   </header>
 
   <section>
-    <h2>Professional Summary</h2>
-    <p style="font-size: 0.92rem;">
-      Dedicated Software Engineering undergraduate and technical Project Manager with a strong foundation in project planning (Project Charter, SRS, Gantt schedules, EVM), responsive web development (HTML5, CSS3, Bootstrap, TypeScript), and Android mobile application engineering using Flutter & Dart. Experienced in leading software teams, structuring relational PostgreSQL schemas, and applying AI/ML tools. Holds the Google AI Professional Certificate and currently pursuing Google Cybersecurity.
-    </p>
-  </section>
-
-  <section>
     <h2>Education</h2>
     <div class="item">
       <div class="item-header">
         <span>Bachelor of Science in Software Engineering (BSSE)</span>
-        <span>Undergraduate • In Progress</span>
+        <span>2024 – 2028 (Expected)</span>
       </div>
-      <div class="item-sub">University of Sindh, Jamshoro — Faculty of Engineering & Technology (FET)</div>
-      <p style="font-size: 0.88rem; color: var(--muted); margin-top: 0.2rem;">
-        Relevant Coursework: Web Engineering, Mobile Application Development, Database Systems, Object-Oriented Software Engineering, Data Structures & Algorithms, Software Quality Assurance, Parallel & Distributed Computing Basics.
+      <div class="item-sub">Faculty of Engineering & Technology (FET), University of Sindh, Jamshoro</div>
+      <p style="font-size: 0.9rem; color: var(--muted); margin-bottom: 0.4rem;">
+        Undergraduate Student • Batch 2K24 (In Progress)
       </p>
-    </div>
-  </section>
-
-  <section>
-    <h2>Certifications & Professional Credentials</h2>
-    <div class="item">
-      <div class="item-header">
-        <span>Google AI Professional Certificate <span class="badge">Verified Credential</span></span>
-        <span>Coursera • Sep 2026</span>
-      </div>
-      <div class="item-sub">Google Career Certificates (Verification: coursera.org/verify/professional-cert/KF1U396GWSE6)</div>
-      <ul style="margin-top: 0.3rem;">
-        <li>Completed 7 comprehensive courses: AI Fundamentals, AI for Brainstorming & Planning, AI for Research & Insights, AI for Writing & Communicating, AI for Content Creation, AI for Data Analysis, and AI for App Building.</li>
-        <li>Demonstrated applied prompt engineering, data analysis, custom AI solutions, and built a portfolio of 20+ AI artifacts.</li>
-      </ul>
-    </div>
-
-    <div class="item">
-      <div class="item-header">
-        <span>Google Cybersecurity Professional Certificate <span class="badge" style="background:#FFF3E0;color:#B45309;">In Progress</span></span>
-        <span>Google Career Certificates</span>
-      </div>
-      <p style="font-size: 0.88rem; color: var(--muted);">Currently advancing through hands-on cybersecurity modules, network defense, threat models, and security principles.</p>
+      <p style="font-size: 0.88rem;">
+        <strong>Relevant Coursework:</strong> Data Structures & Algorithms, Object-Oriented Programming (OOP), Database Management Systems (DBMS), Web Engineering, Mobile Application Development (Flutter), Software Project Management, and Parallel & Distributed Computing (PDC Basics).
+      </p>
     </div>
   </section>
 
   <section>
     <h2>Technical Skills</h2>
     <div class="skills-block">
-      <p><strong>Project Management:</strong> Project Charter Authoring, Software Requirements (SRS), WBS, Gantt Schedule Tracking, Earned Value Management (EVM: SPI/CPI/EAC), Risk Register & Mitigation</p>
-      <p><strong>Languages:</strong> Dart, JavaScript (ES6+), TypeScript, Python, C++, SQL, HTML5, CSS3</p>
-      <p><strong>Web & Mobile:</strong> Flutter (Android), Bootstrap 5, Tailwind CSS, Responsive Design, React.js (Basics)</p>
-      <p><strong>Databases:</strong> PostgreSQL, SQLite, MySQL, LocalStorage API</p>
-      <p><strong>PDC Basics:</strong> Parallel & Distributed Computing Basics, Multithreading, OpenMP Fundamentals, Client-Server</p>
-      <p><strong>Tools:</strong> Git, GitHub, VS Code, Android Studio, Figma, Chrome DevTools, Linux (Ubuntu), Windows</p>
+      <p><strong>Mobile & Frontend (Actively Building):</strong> Flutter, Dart (Android Development), HTML5, CSS3, JavaScript (ES6+), TypeScript, Bootstrap 5, Tailwind CSS</p>
+      <p><strong>Programming & Databases:</strong> Python, C++, SQL, PostgreSQL, SQLite, MySQL</p>
+      <p><strong>UI/UX & Developer Tools:</strong> Figma, Git, GitHub, VS Code, Android Studio, Chrome DevTools</p>
+      <p><strong>Software Engineering & PM:</strong> Software Requirements Specification (SRS/IEEE 830), Project Charter & WBS, Gantt Scheduling, Earned Value Management (EVM), Agile/Scrum Fundamentals</p>
     </div>
   </section>
 
   <section>
-    <h2>Featured Projects</h2>
-
-    <div class="item">
-      <div class="item-header">
-        <span>Automated System for Project Tracking & Information Management (AI-Enabled) <span class="badge">Role: Project Manager</span></span>
-        <span>Python, React.js, PostgreSQL, ML</span>
-      </div>
-      <div class="item-sub">Project Management Course Project — Faculty of Engineering & Technology</div>
-      <ul>
-        <li>Served as <strong>Project Manager</strong> leading a 4-member software engineering team, authoring the formal Project Charter, 28-requirement SRS specification, WBS, and 7-week Gantt schedule.</li>
-        <li>Architected core tracking platform with Role-Based Access Control (RBAC), milestone tracking, budget variance, and automated Earned Value Management (EVM: SPI, CPI, EAC).</li>
-        <li>Directed integration of AI/ML predictive analytics (Random Forest & XGBoost) to forecast project delay probabilities and final cost overruns with What-If scenario simulations.</li>
-      </ul>
-    </div>
+    <h2>Featured Practical & Academic Projects</h2>
     
     <div class="item">
       <div class="item-header">
-        <span>QR Code Scanner App</span>
-        <span>Mobile & Web Application</span>
+        <span>AI-Enabled Project Tracking & Information Management System</span>
+        <span>Academic Case Study (SPM)</span>
       </div>
-      <div class="item-sub">Flutter, Dart, JavaScript, Camera API, Local Storage</div>
+      <div class="item-sub">Role: Project Manager & Requirements Lead (Team of 4) <span class="badge">Charter & SRS v1.1</span></div>
       <ul>
-        <li>Engineered a privacy-centric QR code scanning and generation utility with real-time camera decoding.</li>
-        <li>Implemented URL safety previews, instant clipboard actions, and persistent offline scan history caching.</li>
+        <li>Authored approved Project Charter (v1.1), 28-requirement Software Requirements Specification (SRS FR-01 to FR-28), WBS, and 7-week Gantt schedule.</li>
+        <li>Architected Earned Value Management (EVM) equations (SPI = EV/PV, CPI = EV/AC) and predictive delay model framework for academic software engineering term project.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-header">
-        <span>Secure Vault (In Active Development)</span>
-        <span>Security & Credential Utility</span>
+        <span>Task Manager Mobile Application</span>
+        <span>Flutter • Dart • SQLite</span>
       </div>
-      <div class="item-sub">Python, PostgreSQL, TypeScript, Cryptography (AES-256)</div>
+      <div class="item-sub">Role: Developer</div>
       <ul>
-        <li>Designing an encrypted credential storage manager utilizing master-key derivation (PBKDF2) and AES-256-GCM authenticated encryption.</li>
-        <li>Structured relational PostgreSQL database schemas with automated in-memory clipboard wipe for protection.</li>
+        <li>Engineered a clean mobile task tracker with priority classification (High, Medium, Low) and instant status toggling.</li>
+        <li>Implemented persistent local storage using SQLite with smooth Material 3 animations and zero lag.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-header">
-        <span>FET Website — Faculty of Engineering & Technology Portal</span>
-        <span>Academic Web Platform</span>
+        <span>FET Academic Web Portal</span>
+        <span>HTML5 • CSS3 • JavaScript • Bootstrap 5</span>
       </div>
-      <div class="item-sub">HTML5, CSS3, Bootstrap 5, JavaScript</div>
+      <div class="item-sub">Role: Frontend Developer</div>
       <ul>
-        <li>Developed a mobile-first, accessible academic web portal for department overviews, syllabus outlines, and announcements.</li>
+        <li>Designed and developed a responsive portal prototype for the Faculty of Engineering & Technology, University of Sindh.</li>
+        <li>Features course syllabus viewer, faculty contact directory, and responsive student announcement boards.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-header">
-        <span>Task Manager App</span>
-        <span>Mobile & Web Application</span>
+        <span>Restaurant Website UI/UX</span>
+        <span>Figma • HTML5 • CSS3 • JavaScript</span>
       </div>
-      <div class="item-sub">Flutter, Dart, JavaScript, Local Storage</div>
+      <div class="item-sub">Role: UI/UX Designer & Frontend Developer</div>
       <ul>
-        <li>Built an intuitive task management app featuring priority status tags (High, Medium, Low) and local persistence.</li>
+        <li>Crafted interactive user journeys and design tokens in Figma, then implemented a pixel-accurate responsive web landing page.</li>
+        <li>Includes interactive category filtering, reservation modal dialog, and mobile-first fluid layout.</li>
       </ul>
     </div>
 
     <div class="item">
       <div class="item-header">
-        <span>Restaurant Website (UI/UX)</span>
-        <span>Dining & Booking Platform</span>
+        <span>Secure Vault Cryptographic Store</span>
+        <span>Python • Cryptography</span>
       </div>
-      <div class="item-sub">HTML5, CSS3, Bootstrap, UI/UX Design</div>
+      <div class="item-sub">Role: Developer <span class="badge">In Active Development</span></div>
       <ul>
-        <li>Crafted an interactive dining site with categorized digital menus, price cards, and a table reservation booking form.</li>
+        <li>Implemented client-side encrypted credential store using AES-256-GCM authenticated encryption.</li>
+        <li>Utilized PBKDF2-HMAC-SHA256 with 600,000 iterations adhering to OWASP guidelines for secure key derivation.</li>
       </ul>
+    </div>
+  </section>
+
+  <section>
+    <h2>Certifications & Honors</h2>
+    <div class="item">
+      <div class="item-header">
+        <span>Google AI Professional Certificate</span>
+        <span>Coursera Verified (2026)</span>
+      </div>
+      <p style="font-size: 0.88rem; color: var(--muted); margin-bottom: 0.2rem;">
+        Credential ID: <code>KF1U396GWSE6</code> • <a href="https://coursera.org/verify/KF1U396GWSE6" target="_blank">Verify Credential</a>
+      </p>
+      <p style="font-size: 0.88rem;">
+        Comprehensive 7-course professional credential covering AI fundamentals, prompt engineering, data analysis, and AI app prototyping.
+      </p>
     </div>
 
     <div class="item">
       <div class="item-header">
-        <span>Interactive Analog Clock</span>
-        <span>Mathematical Web Logic</span>
+        <span>Google Cybersecurity Professional Certificate</span>
+        <span>In Progress (Active Enrollment)</span>
       </div>
-      <div class="item-sub">JavaScript (ES6+), CSS3 Transforms, SVG</div>
-      <ul>
-        <li>Programmed fluid trigonometric degree rotation (360°/12h, 360°/60m, 360°/60s) synchronized with system time.</li>
-      </ul>
+      <p style="font-size: 0.88rem;">
+        Undergraduate study covering security foundations, threat analysis, network defense, Linux commands, and risk mitigation.
+      </p>
+    </div>
+
+    <div class="item">
+      <div class="item-header">
+        <span>Undergraduate Course Leadership</span>
+        <span>FET, University of Sindh (2026)</span>
+      </div>
+      <p style="font-size: 0.88rem;">
+        Selected as Project Manager & Team Lead for the Software Project Management course term project.
+      </p>
     </div>
   </section>
 

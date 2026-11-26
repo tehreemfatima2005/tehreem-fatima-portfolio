@@ -1,0 +1,361 @@
+%PDF-1.4
+1 0 obj
+<< /Type /Catalog /Pages 2 0 R >>
+endobj
+2 0 obj
+<< /Type /Pages /Kids [3 0 R] /Count 1 >>
+endobj
+3 0 obj
+<< /Type /Page /Parent 2 0 R /MediaBox [0 0 595.28 841.89] /Contents 4 0 R /Resources << /Font << /F1 5 0 R /F2 6 0 R >> >> >>
+endobj
+4 0 obj
+<< /Length 6154 >>
+stream
+0.25 0.45 0.41 rg
+0 826 595.28 15.89 re f
+BT
+/F1 22 Tf
+0.1 0.15 0.2 rg
+40 800 Td
+(TEHREEM FATIMA) Tj
+ET
+BT
+/F1 11 Tf
+0.25 0.45 0.41 rg
+40 782 Td
+(Software Engineering Student | Flutter & Web Developer) Tj
+ET
+BT
+/F2 8.5 Tf
+0.35 0.4 0.45 rg
+40 768 Td
+(Jamshoro, Sindh, Pakistan  |  fatimatehreem2005@gmail.com  |  github.com/tehreemfatima2005  |  linkedin.com/in/tehreem-fatima-b85a98349) Tj
+ET
+0.8 0.85 0.85 RG
+0.75 w
+40 760 m 555 760 l S
+BT
+/F1 11 Tf
+0.2 0.38 0.34 rg
+40 744 Td
+(EDUCATION) Tj
+ET
+0.25 0.45 0.41 RG
+1.2 w
+40 740 m 180 740 l S
+0.85 0.88 0.88 RG
+0.5 w
+180 740 m 555 740 l S
+BT
+/F1 10 Tf
+0.12 0.15 0.2 rg
+40 723 Td
+(Bachelor of Science in Software Engineering \(BSSE\)) Tj
+/F2 9 Tf
+0.4 0.45 0.5 rg
+360 0 Td
+(2024 - 2028 \(Undergraduate - In Progress\)) Tj
+ET
+BT
+/F2 9 Tf
+0.25 0.45 0.41 rg
+40 711 Td
+(Faculty of Engineering & Technology \(FET\), University of Sindh, Jamshoro) Tj
+ET
+BT
+/F2 8.5 Tf
+0.3 0.35 0.4 rg
+40 700 Td
+(Relevant Coursework: Data Structures & Algorithms, OOP, Database Systems \(DBMS\), Web Engineering,) Tj
+ET
+BT
+/F2 8.5 Tf
+0.3 0.35 0.4 rg
+40 690 Td
+(Mobile App Development \(Flutter\), Software Project Management, Parallel & Distributed Computing Basics.) Tj
+ET
+BT
+/F1 11 Tf
+0.2 0.38 0.34 rg
+40 674 Td
+(TECHNICAL SKILLS) Tj
+ET
+0.25 0.45 0.41 RG
+1.2 w
+40 670 m 180 670 l S
+0.85 0.88 0.88 RG
+0.5 w
+180 670 m 555 670 l S
+BT
+/F1 8.5 Tf
+0.15 0.2 0.25 rg
+40 653 Td
+(Mobile & Frontend:) Tj
+/F2 8.5 Tf
+0.25 0.3 0.35 rg
+105 0 Td
+(Flutter, Dart \(Android Development\), HTML5, CSS3, JavaScript \(ES6+\), TypeScript, Bootstrap 5) Tj
+ET
+BT
+/F1 8.5 Tf
+0.15 0.2 0.25 rg
+40 642 Td
+(Programming & DBs:) Tj
+/F2 8.5 Tf
+0.25 0.3 0.35 rg
+105 0 Td
+(Python, C++, SQL, PostgreSQL, SQLite, MySQL) Tj
+ET
+BT
+/F1 8.5 Tf
+0.15 0.2 0.25 rg
+40 631 Td
+(Tools & UI/UX:) Tj
+/F2 8.5 Tf
+0.25 0.3 0.35 rg
+105 0 Td
+(Figma, Git, GitHub, VS Code, Android Studio, Chrome DevTools) Tj
+ET
+BT
+/F1 8.5 Tf
+0.15 0.2 0.25 rg
+40 620 Td
+(PM & Methodologies:) Tj
+/F2 8.5 Tf
+0.25 0.3 0.35 rg
+105 0 Td
+(SRS Authoring \(IEEE 830\), Project Charter & WBS, Gantt Scheduling, EVM Basics, Agile/Scrum) Tj
+ET
+BT
+/F1 11 Tf
+0.2 0.38 0.34 rg
+40 604 Td
+(FEATURED PRACTICAL & ACADEMIC PROJECTS) Tj
+ET
+0.25 0.45 0.41 RG
+1.2 w
+40 600 m 180 600 l S
+0.85 0.88 0.88 RG
+0.5 w
+180 600 m 555 600 l S
+BT
+/F1 9 Tf
+0.12 0.15 0.2 rg
+40 582 Td
+(AI-Enabled Project Tracking System \(SPM Academic Case Study\)) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+(  |  Python, Flask, Scikit-Learn, EVM Specs) Tj
+ET
+BT
+/F1 8 Tf
+0.25 0.45 0.41 rg
+50 572 Td
+(Role: Project Manager & Requirements Lead \(Team of 4\)) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 563 Td
+(- Authored Project Charter v1.1, 28-requirement SRS \(FR-01 to FR-28\), WBS, and 7-week Gantt schedule.) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 554 Td
+(- Designed Earned Value Management \(EVM\) equations \(SPI = EV/PV, CPI = EV/AC\) and predictive delay model architecture.) Tj
+ET
+BT
+/F1 9 Tf
+0.12 0.15 0.2 rg
+40 542 Td
+(Task Manager Mobile Application) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+(  |  Flutter, Dart, SQLite, Material 3) Tj
+ET
+BT
+/F1 8 Tf
+0.25 0.45 0.41 rg
+50 532 Td
+(Role: Developer) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 523 Td
+(- Built a cross-platform mobile task management application with priority categorization \(High, Med, Low\).) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 514 Td
+(- Implemented persistent local SQLite storage and responsive status filtering with zero lag.) Tj
+ET
+BT
+/F1 9 Tf
+0.12 0.15 0.2 rg
+40 502 Td
+(FET Academic Web Portal) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+(  |  HTML5, CSS3, JavaScript, Bootstrap 5) Tj
+ET
+BT
+/F1 8 Tf
+0.25 0.45 0.41 rg
+50 492 Td
+(Role: Frontend Developer) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 483 Td
+(- Engineered a responsive departmental portal prototype for the Faculty of Engineering & Technology.) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 474 Td
+(- Integrated course outlines, faculty directory, and responsive student announcement boards.) Tj
+ET
+BT
+/F1 9 Tf
+0.12 0.15 0.2 rg
+40 462 Td
+(Restaurant Website UI/UX) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+(  |  Figma, HTML5, Modern CSS3, JavaScript) Tj
+ET
+BT
+/F1 8 Tf
+0.25 0.45 0.41 rg
+50 452 Td
+(Role: UI/UX Designer & Frontend Developer) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 443 Td
+(- Designed high-fidelity interactive wireframes and components in Figma, then implemented in responsive HTML5/CSS3.) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 434 Td
+(- Features interactive category menus, reservation modal dialog, and smooth CSS animations.) Tj
+ET
+BT
+/F1 9 Tf
+0.12 0.15 0.2 rg
+40 422 Td
+(Secure Vault Cryptographic Store) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+(  |  Python, Cryptography \(AES-256-GCM, PBKDF2\)) Tj
+ET
+BT
+/F1 8 Tf
+0.25 0.45 0.41 rg
+50 412 Td
+(Role: Developer) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 403 Td
+(- Implemented client-side encrypted credential store using AES-256-GCM authenticated encryption.) Tj
+ET
+BT
+/F2 8 Tf
+0.25 0.3 0.35 rg
+55 394 Td
+(- Utilized PBKDF2-HMAC-SHA256 with 600,000 iterations \(OWASP standard\) for secure key derivation.) Tj
+ET
+BT
+/F1 11 Tf
+0.2 0.38 0.34 rg
+40 378 Td
+(CERTIFICATIONS & HONORS) Tj
+ET
+0.25 0.45 0.41 RG
+1.2 w
+40 374 m 180 374 l S
+0.85 0.88 0.88 RG
+0.5 w
+180 374 m 555 374 l S
+BT
+/F1 8.5 Tf
+0.12 0.15 0.2 rg
+40 357 Td
+(Google AI Professional Certificate) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+( - Google / Coursera \(Verified: coursera.org/verify/KF1U396GWSE6\)) Tj
+340 0 Td
+(2026) Tj
+ET
+BT
+/F2 8 Tf
+0.3 0.35 0.4 rg
+50 348 Td
+(Comprehensive 7-course professional credential covering AI fundamentals, prompt engineering, data analysis, and AI app prototyping.) Tj
+ET
+BT
+/F1 8.5 Tf
+0.12 0.15 0.2 rg
+40 337 Td
+(Google Cybersecurity Professional Certificate) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+( - Google / Coursera \(Active Enrollment\)) Tj
+340 0 Td
+(In Progress) Tj
+ET
+BT
+/F2 8 Tf
+0.3 0.35 0.4 rg
+50 328 Td
+(Undergraduate study covering network security, threat detection, Linux security commands, and risk mitigation.) Tj
+ET
+BT
+/F1 8.5 Tf
+0.12 0.15 0.2 rg
+40 317 Td
+(Undergraduate SPM Course Leadership) Tj
+/F2 8 Tf
+0.4 0.45 0.5 rg
+( - FET, University of Sindh, Jamshoro) Tj
+340 0 Td
+(2026) Tj
+ET
+BT
+/F2 8 Tf
+0.3 0.35 0.4 rg
+50 308 Td
+(Selected as Project Manager & Team Lead for the 4-member Software Project Management flagship term project.) Tj
+ET
+
+endstream
+endobj
+5 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica-Bold >>
+endobj
+6 0 obj
+<< /Type /Font /Subtype /Type1 /BaseFont /Helvetica >>
+endobj
+xref
+0 7
+0000000000 65535 f 
+0000000009 00000 n 
+0000000058 00000 n 
+0000000115 00000 n 
+0000000257 00000 n 
+0000006463 00000 n 
+0000006538 00000 n 
+trailer
+<< /Size 7 /Root 1 0 R >>
+startxref
+6608
+%%EOF

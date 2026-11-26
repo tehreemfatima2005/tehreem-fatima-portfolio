@@ -334,17 +334,17 @@ img {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  gap: clamp(0.35rem, 0.75vw, 1.1rem);
+  gap: 1.4rem;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
 .nav-link {
-  font-size: clamp(0.78rem, 0.65vw + 0.22rem, 0.88rem);
+  font-size: 0.92rem;
   font-weight: 500;
   color: var(--text-secondary);
-  padding: 0.35rem 0.25rem;
+  padding: 0.4rem 0.2rem;
   position: relative;
   white-space: nowrap;
   letter-spacing: -0.01em;
@@ -1119,24 +1119,40 @@ img {
   margin-top: auto;
 }
 
-.skill-tag {
+.skill-tag,
+.skill-chip {
   display: inline-flex;
   align-items: center;
   gap: 0.35rem;
-  padding: 0.32rem 0.75rem;
+  padding: 0.35rem 0.8rem;
   background-color: var(--bg-subtle);
   border-radius: var(--radius-sm);
-  font-size: 0.8rem;
-  font-weight: 500;
+  font-size: 0.82rem;
+  font-weight: 600;
   color: var(--text-secondary);
-  border: 1px solid var(--border-subtle);
+  border: 1px solid var(--border-light);
   transition: all var(--transition-fast);
 }
 
-.skill-tag:hover {
+.skill-tag:hover,
+.skill-chip:hover {
   background-color: var(--primary-light);
   color: var(--primary);
-  border-color: rgba(65, 115, 105, 0.2);
+  border-color: rgba(65, 115, 105, 0.3);
+  transform: translateY(-1px);
+}
+
+.skill-category-card,
+.cert-card,
+.education-card {
+  transition: all var(--transition-normal);
+}
+
+.skill-category-card:hover,
+.cert-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--primary);
+  box-shadow: var(--shadow-md);
 }
 
 /* ==========================================================================
@@ -2463,7 +2479,7 @@ textarea.form-control {
 /* ==========================================================================
    Responsive Breakpoints
    ========================================================================== */
-@media (max-width: 1160px) {
+@media (max-width: 900px) {
   .site-header nav {
     margin-left: auto;
   }

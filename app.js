@@ -1,5 +1,5 @@
 /**
- * Tehreem Fatima - Software Engineer Portfolio
+ * Tehreem Fatima - Software Engineering Student Portfolio
  * Interactive Application Scripts
  */
 
@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initClipboard();
   initCodeTerminalTabs();
   initScrollAnimations();
+  initAnalogClock();
 });
 
 /* ==========================================================================
@@ -22,7 +23,6 @@ function initTheme() {
   const savedTheme = localStorage.getItem('tf-theme');
   const prefersDark = window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches;
   
-  // Set initial theme
   if (savedTheme) {
     document.documentElement.setAttribute('data-theme', savedTheme);
   } else if (prefersDark) {
@@ -120,7 +120,6 @@ function initProjectFilters() {
         const categories = card.getAttribute('data-category');
         if (filterValue === 'all' || (categories && categories.includes(filterValue))) {
           card.classList.remove('hidden');
-          // Smooth fade in
           card.style.opacity = '0';
           card.style.transform = 'translateY(12px)';
           setTimeout(() => {
@@ -142,123 +141,115 @@ function initProjectFilters() {
 const projectData = {
   projecttracker: {
     title: "AI-Enabled Project Tracking & Information Management System",
-    category: "AI & Project Management Platform",
-    imageMock: "AI Project Tracking Engine",
-    role: "Project Manager (Team Lead)",
-    description: "An AI-enabled enterprise project tracking and management platform featuring automated progress tracking, Earned Value Management (EVM: SPI/CPI/EAC), and machine learning predictive models for schedule delay and budget overrun forecasting.",
-    problem: "Manual, paper-based project tracking creates severe lack of visibility, delayed status reports, and absence of early warning indicators for cost overruns and project schedule slippages.",
-    solution: "Engineered a centralized tracking platform with Role-Based Access Control (RBAC), milestone progress calculation, automated EVM calculations, and machine learning models for early delay prediction and what-if scenario simulations.",
+    category: "Academic Case Study (Software Project Management)",
+    role: "Project Manager & Requirements Lead (Team of 4)",
+    description: "An academic software engineering and project management case study developed for the SPM course (FET, University of Sindh). Directed a 4-member student team to research, author, and specify a complete software architecture for an AI-enabled enterprise project tracking platform.",
+    problem: "Student and enterprise projects frequently suffer from scope creep, unmonitored budget variances, lack of formal requirements baselines, and absent early warning indicators for schedule slippage.",
+    solution: "Authored approved Project Charter (v1.1), 28-requirement SRS (FR-01 to FR-28), 7-week Gantt schedule, and architectural specifications with Earned Value Management (EVM: SPI, CPI, EAC) and machine learning delay risk classification models.",
     highlights: [
-      "Led a 4-member engineering team as Project Manager, authoring the Project Charter, 28-requirement SRS, WBS, and Gantt schedule",
-      "Designed Earned Value Management (EVM) equations: EV = % Completion × BAC, SPI = EV / PV, CPI = EV / AC, EAC = BAC / CPI",
-      "Directed development of AI predictive delay models (Random Forest / XGBoost) and What-If scenario simulations",
-      "Architected Role-Based Access Control (RBAC: Admin, PM, Officer, Auditor) and complete audit logging"
+      "Led 4-member student engineering team as Project Manager, authoring Project Charter v1.1, WBS, and Gantt schedule",
+      "Specified 28 functional requirements (FR-01 to FR-28) covering RBAC, milestone progress, and budget tracking",
+      "Defined EVM mathematical formulas: EV = % Comp * BAC, SPI = EV / PV (SPI > 1.0 ahead of schedule), CPI = EV / AC (CPI < 1.0 cost overrun), EAC = BAC / CPI",
+      "Formulated predictive delay classification architecture (Random Forest / XGBoost specs) and scenario simulations"
     ],
-    techStack: ["Python (Flask)", "React.js", "PostgreSQL", "Scikit-Learn", "EVM Analytics", "Chart.js"],
-    liveDemo: "#",
-    github: "https://github.com/tehreemfatima2005"
+    techStack: ["Python (Flask Spec)", "EVM Analytics", "SRS (IEEE 830)", "Gantt & WBS", "Scikit-Learn Specs"],
+    github: "https://github.com/tehreemfatima2005/ai-project-tracking-system"
   },
   taskmanager: {
     title: "Task Manager App",
-    category: "Mobile & Web Application",
-    imageMock: "Task Manager Architecture",
-    description: "An intuitive productivity and task management application designed to organize daily agendas, prioritize deadlines, and track completion milestones with smooth responsive interactions.",
-    problem: "Students and professionals often struggle with scattered to-do lists, leading to missed deadlines and disorganized workflows.",
-    solution: "Engineered a structured task manager with priority categorization, intuitive status filters (Pending, Active, Completed), and persistent local storage.",
+    category: "Mobile Productivity Application",
+    role: "Developer",
+    description: "An intuitive mobile productivity and task management application designed to organize daily agendas, prioritize deadlines, and track milestones with smooth responsive interactions.",
+    problem: "Students and developers frequently juggle competing course deadlines and scattered to-do lists, causing missed milestones and unorganized daily planning.",
+    solution: "Engineered a structured mobile task manager in Flutter with priority classification (High, Medium, Low), status filters, and local SQLite persistence for dependable offline access.",
     highlights: [
-      "Categorized task tracking with High, Medium, and Low priority tags",
-      "Interactive status toggling with instant visual progress updates",
-      "Clean mobile-friendly layout with smooth touch interactions",
-      "Persistent data caching for reliable offline accessibility"
+      "Categorized task tracking with High, Medium, and Low priority tags and color accents",
+      "Interactive status toggles (Pending, Active, Completed) with instant visual updates",
+      "Persistent local SQLite storage ensuring data integrity and zero cloud dependency",
+      "Clean Material 3 UI with smooth touch transitions optimized for Android devices"
     ],
-    techStack: ["Flutter / Dart", "JavaScript", "HTML5", "CSS3", "Local Storage"],
-    liveDemo: "#",
-    github: "https://github.com/tehreemfatima2005"
+    techStack: ["Flutter", "Dart", "SQLite", "Material 3", "Android"],
+    github: "https://github.com/tehreemfatima2005/task-manager-app"
   },
   fetwebsite: {
     title: "FET Website — Faculty of Engineering & Technology",
-    category: "Academic Web Platform",
-    imageMock: "FET Website Portal",
-    description: "A comprehensive, responsive academic portal engineered for the Faculty of Engineering and Technology (FET) at University Of Sindh, providing centralized access to department updates, curriculum outlines, and faculty info.",
-    problem: "Students and prospective applicants needed an accessible, fast-loading, mobile-friendly hub to access departmental notices, syllabi, and administrative announcements.",
-    solution: "Developed a modern, accessible web portal utilizing Bootstrap and semantic HTML5, ensuring fast load times, structured navigation, and responsive layouts across all device sizes.",
+    category: "Responsive Academic Web Portal",
+    role: "Frontend Developer",
+    description: "A comprehensive departmental web portal prototype engineered for the Faculty of Engineering and Technology (FET) at University of Sindh, providing centralized access to department updates, curriculum outlines, and faculty info.",
+    problem: "Students and applicants needed an accessible, fast-loading, mobile-friendly portal to access departmental notices, course syllabi, and faculty contact directories.",
+    solution: "Developed a modern, accessible web portal utilizing Bootstrap 5 and semantic HTML5, ensuring fast load times, structured navigation, and fluid responsive layouts across all device sizes.",
     highlights: [
-      "Mobile-first responsive architecture customized for University Of Sindh FET",
-      "Organized departmental directories with course curriculum roadmaps",
-      "Dynamic notice board section for real-time academic announcements",
-      "Optimized for high contrast and accessible keyboard navigation"
+      "Mobile-first responsive architecture customized for FET University of Sindh departments",
+      "Organized departmental directories with course curriculum roadmaps and syllabi",
+      "Dynamic notice board component for real-time academic announcements",
+      "High-contrast color palette with full keyboard navigation accessibility"
     ],
-    techStack: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Responsive Design"],
-    liveDemo: "#",
-    github: "https://github.com/tehreemfatima2005"
+    techStack: ["HTML5", "CSS3", "Bootstrap 5", "JavaScript", "Responsive Design"],
+    github: "https://github.com/tehreemfatima2005/fet-academic-portal"
   },
   restaurantui: {
     title: "Restaurant Website (UI/UX)",
-    category: "Web & UI/UX Design",
-    imageMock: "Restaurant Experience",
+    category: "Front-End & UI/UX Design",
+    role: "UI/UX Designer & Frontend Developer",
     description: "A visually engaging restaurant and dining website featuring an interactive food showcase, categorized digital menu, online table reservation flow, and customer testimonial cards.",
     problem: "Many dining websites have cluttered menus, lack mobile responsiveness, and create friction during the reservation process.",
-    solution: "Crafted a human-centered UI/UX design with appetizing visual hierarchy, categorized food filtering (Starters, Mains, Desserts, Beverages), and an effortless table booking form.",
+    solution: "Crafted interactive UI/UX wireframes in Figma, then implemented a pixel-accurate responsive web landing page with categorized menu filtering (Starters, Mains, Desserts, Beverages) and table booking.",
     highlights: [
-      "Modern aesthetic color palette with elegant typography and card hover states",
-      "Interactive digital menu with dietary tags and dynamic price badges",
+      "Designed high-fidelity user journeys and component library in Figma first",
+      "Interactive digital menu filtering with dietary tags and dynamic price badges",
       "Client-side validated reservation form with instant date & time picker",
-      "100% fluid mobile responsiveness across smartphones and tablets"
+      "100% fluid mobile responsiveness across smartphones, tablets, and desktops"
     ],
-    techStack: ["HTML5", "CSS3", "Bootstrap", "JavaScript", "Figma to Code"],
-    liveDemo: "#",
-    github: "https://github.com/tehreemfatima2005"
+    techStack: ["Figma", "HTML5", "Modern CSS3", "JavaScript"],
+    github: "https://github.com/tehreemfatima2005/restaurant-website-uiux"
   },
   securevault: {
     title: "Secure Vault (In Active Development)",
-    category: "Full-Stack & Security Utility",
-    imageMock: "Secure Vault System",
-    description: "A security-first credential storage and encrypted digital vault currently being built to store passwords, API keys, and sensitive notes safely using robust hashing and structured database storage.",
-    problem: "Users frequently store passwords in unencrypted notes or reuse weak credentials across accounts, leaving them vulnerable to data breaches.",
-    solution: "Designing a protected digital vault with master key encryption, password strength evaluation, and secure PostgreSQL database persistence for encrypted records.",
+    category: "Security & Cryptographic Prototype",
+    role: "Developer",
+    description: "A security-first credential storage and encrypted digital vault prototype designed with Python cryptography to safeguard passwords, API keys, and private credentials.",
+    problem: "Users frequently store passwords in unencrypted plain text notes or use weak key derivation, leaving credentials susceptible to extraction.",
+    solution: "Engineered a client-side encrypted vault using AES-256-GCM authenticated encryption and PBKDF2-HMAC-SHA256 key derivation with 600,000 iterations (aligning with current OWASP standards).",
     highlights: [
-      "Currently under active engineering with focused cryptographic principles",
-      "Structured relational data schema with PostgreSQL and Python backend logic",
-      "One-click copy with automatic memory clipboard clearing for security",
-      "Interactive password generator with customizable symbol and entropy rules"
+      "AES-256-GCM authenticated encryption guaranteeing confidentiality and ciphertext integrity",
+      "PBKDF2 key derivation configured with 600,000 iterations adhering to OWASP recommendations",
+      "Structured PostgreSQL relational schema storing only encrypted blobs, nonces, and unique salts",
+      "One-click copy with memory clipboard clearing for enhanced operational security"
     ],
-    techStack: ["Python", "PostgreSQL", "TypeScript", "Cryptography / AES", "CSS3"],
-    liveDemo: "#",
-    github: "https://github.com/tehreemfatima2005"
+    techStack: ["Python", "AES-256-GCM", "PBKDF2 (600k rounds)", "PostgreSQL"],
+    github: "https://github.com/tehreemfatima2005/secure-vault-crypto"
   },
   analogclock: {
     title: "Interactive Analog Clock",
-    category: "Web Application & Visual Logic",
-    imageMock: "Analog Clock Engine",
+    category: "Interactive Web Application & Visual Logic",
+    role: "Developer",
     description: "A mathematically precise analog clock featuring smooth continuous rotational hands (hour, minute, second), dynamic dual themes (light/dark), and synchronized real-time digital time displays.",
-    problem: "Building a fluid analog clock requires accurate trigonometric angles, preventing visual jumping on minute transitions, and synchronizing with system time.",
-    solution: "Programmed accurate degree calculations for each hand using JavaScript date objects and CSS hardware-accelerated transforms with smooth CSS keyframes.",
+    problem: "Building a fluid analog clock requires accurate trigonometric angle mapping, preventing visual jumping on minute transitions, and synchronizing with system time.",
+    solution: "Programmed real-time angle degree calculations using JavaScript Math.sin/Math.cos and HTML5 Canvas 2D rendering with continuous requestAnimationFrame execution.",
     highlights: [
       "Mathematical degree mapping (360°/12h, 360°/60m, 360°/60s) for fluid rotation",
+      "Live running canvas rendering at 60 FPS right on the portfolio project card",
       "Synchronized digital time readout with date, day, and AM/PM indicators",
-      "Minimalist, soft aesthetic dial with clean numeral markers and smooth hands",
-      "Zero dependencies — lightweight, performant, and battery-friendly"
+      "Zero external dependencies — lightweight, performant, and battery-friendly"
     ],
-    techStack: ["JavaScript (ES6+)", "CSS3 Transforms", "HTML5", "Vector SVG"],
-    liveDemo: "#",
-    github: "https://github.com/tehreemfatima2005"
+    techStack: ["JavaScript (ES6+)", "HTML5 Canvas", "Trigonometry", "CSS3"],
+    github: "https://github.com/tehreemfatima2005/interactive-analog-clock"
   },
   qrcodescanner: {
     title: "QR Code Scanner App",
-    category: "Mobile & Web Application",
-    imageMock: "QR Scanner Engine",
-    description: "A fast, privacy-focused QR code scanning and generation utility with real-time camera feed detection, URL preview safety checks, and offline scan history.",
+    category: "Android Mobile Utility",
+    role: "Developer",
+    description: "A fast, privacy-focused QR code and barcode scanning application built in Flutter for Android, handling real-time camera lifecycle permissions, barcode parsing, and local history.",
     problem: "Many QR scanner utilities are bloated with ads, require invasive permissions, or compromise user privacy when scanning links.",
-    solution: "Engineered a lightweight, client-side QR scanner with instant camera frame decoding, safe URL validation, and local storage history caching.",
+    solution: "Engineered a lightweight, client-side QR scanner in Flutter utilizing mobile_scanner with instant frame decoding, safe URL preview validation, and local scan history caching.",
     highlights: [
-      "Sub-second camera feed QR code recognition and image upload decode",
-      "Built-in custom QR code generator with downloadable high-res codes",
-      "Persistent local storage for scan history with one-tap clipboard copy",
+      "Sub-second camera feed QR code recognition and barcode decoding",
+      "Proper camera lifecycle state handling (pause/resume/dispose) in Flutter",
+      "Built-in safe URL preview and one-tap clipboard copy",
       "Zero intrusive permissions and 100% offline-capable processing"
     ],
-    techStack: ["Flutter / Dart", "JavaScript", "HTML5 Canvas", "Camera API", "Local Storage"],
-    liveDemo: "#",
-    github: "https://github.com/tehreemfatima20052005"
+    techStack: ["Flutter", "Dart", "mobile_scanner", "Android"],
+    github: "https://github.com/tehreemfatima2005/flutter-qr-scanner"
   }
 };
 
@@ -306,11 +297,11 @@ function initModals() {
     }
   });
 
-  // Handle Resume Print/Download
+  // Handle Resume Download Toast
   const downloadResumeBtn = document.getElementById('download-resume-btn');
   if (downloadResumeBtn) {
     downloadResumeBtn.addEventListener('click', () => {
-      showToast("Downloading Tehreem Fatima's Resume...", "success");
+      showToast("Downloading Tehreem Fatima's PDF Resume...", "success");
     });
   }
 }
@@ -333,7 +324,7 @@ function populateProjectModal(data) {
   document.getElementById('modal-project-title').textContent = data.title;
   const categoryElem = document.getElementById('modal-project-category');
   if (data.role) {
-    categoryElem.innerHTML = `${data.category} &nbsp;•&nbsp; <span style="background:rgba(217,119,6,0.14);color:#d97706;padding:2px 8px;border-radius:12px;font-weight:700;">Role: ${data.role}</span>`;
+    categoryElem.innerHTML = `${data.category} &nbsp;•&nbsp; <span style="background:rgba(65,115,105,0.15);color:var(--primary);padding:2px 8px;border-radius:12px;font-weight:700;">Role: ${data.role}</span>`;
   } else {
     categoryElem.textContent = data.category;
   }
@@ -365,11 +356,11 @@ function populateProjectModal(data) {
     techContainer.appendChild(span);
   });
 
-  // Links
-  const liveLink = document.getElementById('modal-project-live');
+  // GitHub Link
   const gitLink = document.getElementById('modal-project-github');
-  if (liveLink) liveLink.href = data.liveDemo;
-  if (gitLink) gitLink.href = data.github;
+  if (gitLink && data.github) {
+    gitLink.href = data.github;
+  }
 }
 
 /* ==========================================================================
@@ -381,48 +372,44 @@ function initCodeTerminalTabs() {
 
   const snippets = {
     engineer: `
-<span class="keyword">const</span> <span class="var-name">engineer</span> = {
-  <span class="var-name">name</span>: <span class="string">"Tehreem Fatima"</span>,
-  <span class="var-name">role</span>: <span class="string">"Software Engineer (Web & Mobile)"</span>,
-  <span class="var-name">passions</span>: [<span class="string">"Clean Code"</span>, <span class="string">"Design Systems"</span>, <span class="string">"Scalable APIs"</span>],
-  <span class="var-name">coreStacks</span>: {
-    <span class="var-name">web</span>: [<span class="string">"React"</span>, <span class="string">"Next.js"</span>, <span class="string">"TypeScript"</span>, <span class="string">"Tailwind"</span>],
-    <span class="var-name">mobile</span>: [<span class="string">"Flutter"</span>, <span class="string">"Dart"</span>, <span class="string">"React Native"</span>],
-    <span class="var-name">backend</span>: [<span class="string">"Node.js"</span>, <span class="string">"Python"</span>, <span class="string">"PostgreSQL"</span>, <span class="string">"Firebase"</span>]
-  },
-  <span class="var-name">availableForHire</span>: <span class="boolean">true</span>,
-  <span class="var-name">shipQualityCode</span>: () => <span class="keyword">return</span> <span class="string">"Robust, user-centric experiences ✨"</span>
-};`,
+<span class="keyword">interface</span> <span class="type-name">Undergraduate</span> {
+  <span class="prop">name</span>: <span class="string">"Tehreem Fatima"</span>;
+  <span class="prop">degree</span>: <span class="string">"BS Software Engineering (BSSE)"</span>;
+  <span class="prop">department</span>: <span class="string">"FET, University of Sindh, Jamshoro"</span>;
+  <span class="prop">batch</span>: <span class="string">"2K24 (Class of 2024-2028)"</span>;
+  <span class="prop">status</span>: <span class="string">"Undergraduate • Open for Internships"</span>;
+  <span class="prop">coreFocus</span>: [<span class="string">"Flutter & Dart"</span>, <span class="string">"Web Engineering"</span>, <span class="string">"Software PM"</span>];
+  <span class="prop">verifiedCredentials</span>: [<span class="string">"Google AI Professional Certificate"</span>];
+  <span class="prop">goal</span>: () =&gt; <span class="string">"Deliver reliable, well-tested code & clear documentation"</span>;
+}`,
 
     architecture: `
-<span class="keyword">class</span> <span class="var-name">CleanArchitecture</span> {
-  <span class="comment">// Separation of Concerns: UI -> Domain -> Data</span>
-  <span class="keyword">final</span> <span class="var-name">PresentationLayer</span> uiView;
-  <span class="keyword">final</span> <span class="var-name">DomainUseCase</span> businessLogic;
-  <span class="keyword">final</span> <span class="var-name">RepositoryContract</span> dataSource;
+<span class="keyword">class</span> <span class="type-name">AcademicCoursework</span> {
+  <span class="comment">// University of Sindh - Department of Software Engineering</span>
+  <span class="keyword">final</span> <span class="type-name">List&lt;String&gt;</span> coreFoundations = [
+    <span class="string">"Data Structures & Algorithms"</span>,
+    <span class="string">"Object-Oriented Programming (OOP)"</span>,
+    <span class="string">"Database Management Systems (DBMS)"</span>,
+    <span class="string">"Web Engineering & Mobile Development"</span>,
+    <span class="string">"Software Project Management (SPM)"</span>
+  ];
 
-  <span class="var-name">CleanArchitecture</span>({
-    <span class="keyword">required</span> <span class="keyword">this</span>.<span class="var-name">uiView</span>,
-    <span class="keyword">required</span> <span class="keyword">this</span>.<span class="var-name">businessLogic</span>,
-    <span class="keyword">required</span> <span class="keyword">this</span>.<span class="var-name">dataSource</span>,
-  });
-
-  <span class="comment">// Predictable, testable, and maintainable</span>
-  <span class="keyword">void</span> <span class="var-name">executePipeline</span>() {
-    <span class="keyword">this</span>.<span class="var-name">businessLogic</span>.<span class="var-name">validateAndEmit</span>();
+  <span class="type-name">void</span> <span class="var-name">practiceCraft</span>() {
+    <span class="keyword">this</span>.<span class="var-name">writeCleanCode</span>();
+    <span class="keyword">this</span>.<span class="var-name">documentRequirements</span>();
   }
 }`,
 
     manifesto: `
 {
-  <span class="string">"philosophy"</span>: <span class="string">"Software Engineering is an art of clarity."</span>,
-  <span class="string">"principles"</span>: [
-    <span class="string">"1. Write code humans can read and computers can execute fast."</span>,
+  <span class="string">"studentPhilosophy"</span>: <span class="string">"Good software engineering balances clear code with structured process."</span>,
+  <span class="string">"rules"</span>: [
+    <span class="string">"1. Understand the problem before writing a line of code."</span>,
     <span class="string">"2. Build accessible, responsive interfaces from day one."</span>,
-    <span class="string">"3. Test edge cases, handle errors gracefully."</span>,
-    <span class="string">"4. Never stop learning and refining craft."</span>
+    <span class="string">"3. Test thoroughly and handle errors gracefully."</span>,
+    <span class="string">"4. Keep learning and refining the craft daily."</span>
   ],
-  <span class="string">"status"</span>: <span class="string">"Ready to create remarkable products."</span>
+  <span class="string">"status"</span>: <span class="string">"Eager to contribute to meaningful engineering projects."</span>
 }`
   };
 
@@ -439,22 +426,22 @@ function initCodeTerminalTabs() {
 }
 
 /* ==========================================================================
-   6. Contact Form Validation & Submission
+   6. Contact Form Validation & Direct Mailto Dispatch
    ========================================================================== */
 function initContactForm() {
-  const form = document.getElementById('portfolio-contact-form');
+  const form = document.getElementById('contact-form') || document.getElementById('portfolio-contact-form');
   if (!form) return;
 
   form.addEventListener('submit', (e) => {
     e.preventDefault();
 
-    let isValid = true;
     const nameInput = document.getElementById('contact-name');
     const emailInput = document.getElementById('contact-email');
     const subjectInput = document.getElementById('contact-subject');
     const messageInput = document.getElementById('contact-message');
 
-    // Validation rules
+    let isValid = true;
+
     if (!nameInput.value.trim()) {
       showInputError(nameInput);
       isValid = false;
@@ -477,7 +464,7 @@ function initContactForm() {
       clearInputError(subjectInput);
     }
 
-    if (!messageInput.value.trim() || messageInput.value.trim().length < 10) {
+    if (!messageInput.value.trim() || messageInput.value.trim().length < 5) {
       showInputError(messageInput);
       isValid = false;
     } else {
@@ -487,23 +474,26 @@ function initContactForm() {
     if (isValid) {
       const submitBtn = form.querySelector('button[type="submit"]');
       const originalText = submitBtn.innerHTML;
-      submitBtn.innerHTML = `
-        <svg class="spinner" viewBox="0 0 50 50" style="width:18px;height:18px;animation:spin 1s linear infinite;">
-          <circle cx="25" cy="25" r="20" fill="none" stroke="currentColor" stroke-width="4"></circle>
-        </svg> Sending Message...
-      `;
+      submitBtn.innerHTML = `Opening Mail Client...`;
       submitBtn.disabled = true;
+
+      const subject = encodeURIComponent(subjectInput.value.trim());
+      const body = encodeURIComponent(
+        `Hi Tehreem,\n\nName: ${nameInput.value.trim()}\nEmail: ${emailInput.value.trim()}\n\nMessage:\n${messageInput.value.trim()}`
+      );
+
+      // Open email client
+      window.location.href = `mailto:fatimatehreem2005@gmail.com?subject=${subject}&body=${body}`;
 
       setTimeout(() => {
         submitBtn.innerHTML = originalText;
         submitBtn.disabled = false;
         form.reset();
-        showToast("Thank you! Your message has been sent successfully. Tehreem will reply soon!", "success");
-      }, 1200);
+        showToast("Opening your email client to send message to Tehreem!", "success");
+      }, 1000);
     }
   });
 
-  // Clear error on input
   form.querySelectorAll('.form-control').forEach(input => {
     input.addEventListener('input', () => {
       clearInputError(input);
@@ -513,91 +503,170 @@ function initContactForm() {
 
 function showInputError(input) {
   input.classList.add('invalid');
+  input.style.borderColor = '#ef4444';
 }
 
 function clearInputError(input) {
   input.classList.remove('invalid');
+  input.style.borderColor = '';
 }
 
 /* ==========================================================================
    7. Clipboard Copy Helper
    ========================================================================== */
 function initClipboard() {
-  const copyButtons = document.querySelectorAll('.copy-btn');
-  copyButtons.forEach(btn => {
+  const copyBtns = document.querySelectorAll('.copy-btn');
+  copyBtns.forEach(btn => {
     btn.addEventListener('click', () => {
-      const textToCopy = btn.getAttribute('data-clipboard-text') || "fatimatehreem2005@gmail.com";
-      navigator.clipboard.writeText(textToCopy).then(() => {
-        const originalText = btn.textContent;
-        btn.textContent = "Copied!";
-        showToast(`Email copied: ${textToCopy}`, "success");
-        setTimeout(() => {
-          btn.textContent = originalText;
-        }, 2000);
-      }).catch(() => {
-        showToast("Copied to clipboard!", "success");
-      });
+      const textToCopy = btn.getAttribute('data-clipboard-text');
+      if (textToCopy) {
+        navigator.clipboard.writeText(textToCopy).then(() => {
+          showToast(`Copied "${textToCopy}" to clipboard!`, 'success');
+        }).catch(() => {
+          showToast("Failed to copy text", "error");
+        });
+      }
     });
   });
 }
 
 /* ==========================================================================
-   8. Toast Notification System
+   8. Live HTML5 Canvas Analog Clock (Running Real-Time Code Proof)
    ========================================================================== */
-let toastTimeout;
-function showToast(message, type = 'success') {
-  let toast = document.getElementById('toast-notification');
-  if (!toast) {
-    toast = document.createElement('div');
-    toast.id = 'toast-notification';
-    toast.className = 'toast-notification';
-    document.body.appendChild(toast);
+function initAnalogClock() {
+  const canvas = document.getElementById('live-analog-clock-canvas');
+  const readout = document.getElementById('live-clock-digital-readout');
+  if (!canvas) return;
+
+  const ctx = canvas.getContext('2d');
+  const radius = canvas.width / 2;
+  ctx.translate(radius, radius);
+  const drawRadius = radius * 0.90;
+
+  function drawClock() {
+    drawFace(ctx, drawRadius);
+    drawNumbers(ctx, drawRadius);
+    drawTime(ctx, drawRadius);
   }
 
-  // Type styling
-  toast.className = `toast-notification ${type}`;
-  toast.innerHTML = `
-    <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
-      ${type === 'success' 
-        ? '<path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline>' 
-        : '<circle cx="12" cy="12" r="10"></circle><line x1="12" y1="16" x2="12" y2="12"></line><line x1="12" y1="8" x2="12.01" y2="8"></line>'}
-    </svg>
-    <span>${message}</span>
-  `;
+  function drawFace(ctx, radius) {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    ctx.beginPath();
+    ctx.arc(0, 0, radius, 0, 2 * Math.PI);
+    ctx.fillStyle = isDark ? '#1e293b' : '#ffffff';
+    ctx.fill();
+    ctx.strokeStyle = isDark ? '#334155' : '#417369';
+    ctx.lineWidth = 3.5;
+    ctx.stroke();
 
-  toast.classList.add('show');
+    // Center pivot
+    ctx.beginPath();
+    ctx.arc(0, 0, 3.5, 0, 2 * Math.PI);
+    ctx.fillStyle = isDark ? '#38bdf8' : '#417369';
+    ctx.fill();
+  }
 
-  clearTimeout(toastTimeout);
-  toastTimeout = setTimeout(() => {
-    toast.classList.remove('show');
-  }, 3800);
+  function drawNumbers(ctx, radius) {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    ctx.font = 'bold ' + (radius * 0.16) + 'px "Plus Jakarta Sans", sans-serif';
+    ctx.textBaseline = 'middle';
+    ctx.textAlign = 'center';
+    ctx.fillStyle = isDark ? '#94a3b8' : '#334155';
+    for (let num = 1; num <= 12; num++) {
+      const ang = (num * Math.PI) / 6;
+      ctx.rotate(ang);
+      ctx.translate(0, -radius * 0.78);
+      ctx.rotate(-ang);
+      ctx.fillText(num.toString(), 0, 0);
+      ctx.rotate(ang);
+      ctx.translate(0, radius * 0.78);
+      ctx.rotate(-ang);
+    }
+  }
+
+  function drawTime(ctx, radius) {
+    const isDark = document.documentElement.getAttribute('data-theme') === 'dark';
+    const now = new Date();
+    let hour = now.getHours();
+    let minute = now.getMinutes();
+    let second = now.getSeconds();
+    let millisecond = now.getMilliseconds();
+
+    // Digital readout
+    if (readout) {
+      const pad = (n) => String(n).padStart(2, '0');
+      readout.textContent = `${pad(hour)}:${pad(minute)}:${pad(second)}`;
+    }
+
+    // Hour hand
+    hour = hour % 12;
+    const hourAng = (hour * Math.PI / 6) + (minute * Math.PI / (6 * 60)) + (second * Math.PI / (360 * 60));
+    drawHand(ctx, hourAng, radius * 0.5, 3.5, isDark ? '#f8fafc' : '#1e293b');
+
+    // Minute hand
+    const minuteAng = (minute * Math.PI / 30) + (second * Math.PI / (30 * 60));
+    drawHand(ctx, minuteAng, radius * 0.72, 2.2, isDark ? '#cbd5e1' : '#475569');
+
+    // Second hand (smooth continuous glide)
+    const smoothSecond = second + millisecond / 1000;
+    const secondAng = smoothSecond * Math.PI / 30;
+    drawHand(ctx, secondAng, radius * 0.82, 1.2, '#ef4444');
+  }
+
+  function drawHand(ctx, pos, length, width, color) {
+    ctx.beginPath();
+    ctx.lineWidth = width;
+    ctx.lineCap = 'round';
+    ctx.strokeStyle = color;
+    ctx.moveTo(0, 0);
+    ctx.rotate(pos);
+    ctx.lineTo(0, -length);
+    ctx.stroke();
+    ctx.rotate(-pos);
+  }
+
+  function animate() {
+    ctx.clearRect(-radius, -radius, canvas.width, canvas.height);
+    drawClock();
+    requestAnimationFrame(animate);
+  }
+  animate();
 }
 
 /* ==========================================================================
-   9. Scroll Reveal Animations (Subtle & Performant)
+   9. Scroll Animations Observer
    ========================================================================== */
 function initScrollAnimations() {
-  const animatedElements = document.querySelectorAll('.skill-card, .project-card, .timeline-card, .service-card, .about-pillars .pillar-item');
-
-  if ('IntersectionObserver' in window) {
-    const observer = new IntersectionObserver((entries, obs) => {
-      entries.forEach(entry => {
-        if (entry.isIntersecting) {
-          entry.target.style.opacity = '1';
-          entry.target.style.transform = 'translateY(0)';
-          obs.unobserve(entry.target);
-        }
-      });
-    }, {
-      threshold: 0.1,
-      rootMargin: '0px 0px -40px 0px'
-    });
-
-    animatedElements.forEach(el => {
-      el.style.opacity = '0';
-      el.style.transform = 'translateY(18px)';
-      el.style.transition = 'opacity 0.5s ease-out, transform 0.5s ease-out';
-      observer.observe(el);
-    });
+  const elements = document.querySelectorAll('.project-card, .education-card, .skill-category-card, .cert-card');
+  
+  if (!('IntersectionObserver' in window)) {
+    elements.forEach(el => el.classList.add('visible'));
+    return;
   }
+
+  const observer = new IntersectionObserver((entries, obs) => {
+    entries.forEach(entry => {
+      if (entry.isIntersecting) {
+        entry.target.classList.add('visible');
+        obs.unobserve(entry.target);
+      }
+    });
+  }, { threshold: 0.1 });
+
+  elements.forEach(el => observer.observe(el));
+}
+
+/* ==========================================================================
+   10. Toast Notification System
+   ========================================================================== */
+function showToast(message, type = 'info') {
+  const container = document.getElementById('toast-notification');
+  if (!container) return;
+
+  container.textContent = message;
+  container.className = `toast-notification toast-${type} show`;
+
+  setTimeout(() => {
+    container.classList.remove('show');
+  }, 3500);
 }
