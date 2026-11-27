@@ -153,7 +153,7 @@ const projectData = {
       "Formulated predictive delay classification architecture (Random Forest / XGBoost specs) and scenario simulations"
     ],
     techStack: ["Python (Flask Spec)", "EVM Analytics", "SRS (IEEE 830)", "Gantt & WBS", "Scikit-Learn Specs"],
-    github: "https://github.com/tehreemfatima2005/ai-project-tracking-system"
+    github: "https://github.com/tehreemfatima2005?tab=repositories"
   },
   taskmanager: {
     title: "Task Manager App",
@@ -169,7 +169,7 @@ const projectData = {
       "Clean Material 3 UI with smooth touch transitions optimized for Android devices"
     ],
     techStack: ["Flutter", "Dart", "SQLite", "Material 3", "Android"],
-    github: "https://github.com/tehreemfatima2005/task-manager-app"
+    github: "https://github.com/tehreemfatima2005?tab=repositories"
   },
   fetwebsite: {
     title: "FET Website — Faculty of Engineering & Technology",
@@ -185,7 +185,7 @@ const projectData = {
       "High-contrast color palette with full keyboard navigation accessibility"
     ],
     techStack: ["HTML5", "CSS3", "Bootstrap 5", "JavaScript", "Responsive Design"],
-    github: "https://github.com/tehreemfatima2005/fet-academic-portal"
+    github: "https://github.com/tehreemfatima2005?tab=repositories"
   },
   restaurantui: {
     title: "Restaurant Website (UI/UX)",
@@ -201,23 +201,23 @@ const projectData = {
       "100% fluid mobile responsiveness across smartphones, tablets, and desktops"
     ],
     techStack: ["Figma", "HTML5", "Modern CSS3", "JavaScript"],
-    github: "https://github.com/tehreemfatima2005/restaurant-website-uiux"
+    github: "https://github.com/tehreemfatima2005?tab=repositories"
   },
   securevault: {
-    title: "Secure Vault (In Active Development)",
-    category: "Security & Cryptographic Prototype",
+    title: "Secure Vault (Python Prototype)",
+    category: "Security & Cryptographic Script",
     role: "Developer",
-    description: "A security-first credential storage and encrypted digital vault prototype designed with Python cryptography to safeguard passwords, API keys, and private credentials.",
-    problem: "Users frequently store passwords in unencrypted plain text notes or use weak key derivation, leaving credentials susceptible to extraction.",
-    solution: "Engineered a client-side encrypted vault using AES-256-GCM authenticated encryption and PBKDF2-HMAC-SHA256 key derivation with 600,000 iterations (aligning with current OWASP standards).",
+    description: "A security-focused credential management script developed in Python exploring authenticated encryption using AES-256-GCM and password-based key derivation using PBKDF2.",
+    problem: "Developers frequently store credentials or API keys in plain text scripts or configuration files without encryption.",
+    solution: "Engineered a Python prototype utilizing AES-256-GCM authenticated encryption and PBKDF2 key derivation with salted hashes for storing secrets in SQLite or PostgreSQL.",
     highlights: [
-      "AES-256-GCM authenticated encryption guaranteeing confidentiality and ciphertext integrity",
-      "PBKDF2 key derivation configured with 600,000 iterations adhering to OWASP recommendations",
-      "Structured PostgreSQL relational schema storing only encrypted blobs, nonces, and unique salts",
-      "One-click copy with memory clipboard clearing for enhanced operational security"
+      "Explores AES-256-GCM authenticated encryption for credential confidentiality and ciphertext integrity",
+      "Implements PBKDF2 key derivation from a master passphrase using per-record cryptographic salts",
+      "Relational database schema storing ciphertext blobs and nonces for safe retrieval",
+      "Command-line script interface for encrypting, storing, and decrypting credentials"
     ],
-    techStack: ["Python", "AES-256-GCM", "PBKDF2 (600k rounds)", "PostgreSQL"],
-    github: "https://github.com/tehreemfatima2005/secure-vault-crypto"
+    techStack: ["Python", "AES-256-GCM", "PBKDF2", "SQLite / PostgreSQL"],
+    github: "https://github.com/tehreemfatima2005?tab=repositories"
   },
   analogclock: {
     title: "Interactive Analog Clock",
@@ -233,7 +233,7 @@ const projectData = {
       "Zero external dependencies — lightweight, performant, and battery-friendly"
     ],
     techStack: ["JavaScript (ES6+)", "HTML5 Canvas", "Trigonometry", "CSS3"],
-    github: "https://github.com/tehreemfatima2005/interactive-analog-clock"
+    github: "https://github.com/tehreemfatima2005?tab=repositories"
   },
   qrcodescanner: {
     title: "QR Code Scanner App",
@@ -249,7 +249,7 @@ const projectData = {
       "Zero intrusive permissions and 100% offline-capable processing"
     ],
     techStack: ["Flutter", "Dart", "mobile_scanner", "Android"],
-    github: "https://github.com/tehreemfatima2005/flutter-qr-scanner"
+    github: "https://github.com/tehreemfatima2005?tab=repositories"
   }
 };
 

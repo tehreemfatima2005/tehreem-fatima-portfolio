@@ -26,12 +26,12 @@
 <body>
 
   <!-- ==========================================================================
-       Header / Sticky Navigation Bar (Consolidated to 6 Core Items)
+       Header / Sticky Navigation Bar (6 Core Items)
        ========================================================================== -->
   <header class="site-header" role="banner">
     <div class="container nav-container">
       <a href="#hero" class="brand-logo" aria-label="Tehreem Fatima Portfolio Home">
-        <img src="assets/profile.jpeg" alt="Tehreem Fatima" class="logo-avatar" onerror="this.style.display='none'">
+        <img src="assets/profile.jpeg" alt="Tehreem Fatima" class="logo-avatar" onerror="this.onerror=null; this.style.display='none';">
         <span class="brand-name">Tehreem Fatima</span>
       </a>
 
@@ -106,18 +106,12 @@
             Hi, I'm <span class="highlight">Tehreem Fatima</span>
           </h1>
 
-          <p class="hero-role-tag" style="font-size:1.25rem;font-weight:700;color:var(--primary);margin-bottom:0.75rem;">
+          <p class="hero-role-tag">
             Software Engineering Student | Flutter &amp; Web Developer
           </p>
 
-          <p style="font-size:0.95rem;color:var(--text-muted);margin-bottom:1.2rem;display:flex;align-items:center;gap:0.4rem;flex-wrap:wrap;">
-            <span>🏛️ Faculty of Engineering &amp; Technology (FET), University of Sindh</span>
-            <span>•</span>
-            <span>📍 Jamshoro / Hyderabad, Pakistan</span>
-          </p>
-
           <p class="hero-description">
-            Undergraduate software engineering student with hands-on practice in building responsive web applications (HTML5, CSS3, JavaScript, Bootstrap 5) and cross-platform Android apps with Flutter &amp; Dart. Complementing code with formal Software Project Management training, SRS requirements engineering (IEEE 830), and Earned Value Management (EVM).
+            Undergraduate software engineering student with practical coursework in building responsive web applications (HTML5, CSS3, JavaScript, Bootstrap 5) and cross-platform Android mobile apps with Flutter &amp; Dart. Bringing structured Software Project Management foundations including SRS requirements engineering (IEEE 830) and Earned Value Management (EVM).
           </p>
 
           <!-- Authentic Academic & Skill Badges -->
@@ -145,7 +139,7 @@
           <!-- Grounded & Honest Stats -->
           <div class="hero-stats">
             <div class="stat-item">
-              <span class="stat-number">7+</span>
+              <span class="stat-number">6</span>
               <span class="stat-label">Practical &amp; Course Projects</span>
             </div>
             <div class="stat-item">
@@ -167,38 +161,10 @@
         <div class="hero-image-wrapper">
           <div class="hero-image-card">
             <div class="profile-frame">
-              <img src="assets/profile.jpeg" alt="Tehreem Fatima - Software Engineering Student" class="profile-img">
-            </div>
-
-            <!-- Floating Skill Pill: Flutter -->
-            <div class="floating-badge badge-flutter" aria-hidden="true">
-              <div class="floating-badge-icon">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="currentColor">
-                  <path d="M14.314 0L2.3 12 6 15.7 21.684.013h-7.37zM6.02 15.672L0 21.692l3.686 3.686 6.02-6.02-3.686-3.686zm7.394 0l-3.686 3.686 4.314 4.314h7.372l-8-8z"/>
-                </svg>
-              </div>
-              <div class="floating-badge-text">
-                <strong>Flutter &amp; Dart</strong>
-                <span>Mobile Development</span>
-              </div>
-            </div>
-
-            <!-- Floating Skill Pill: Web & UI/UX -->
-            <div class="floating-badge badge-react" aria-hidden="true">
-              <div class="floating-badge-icon">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-                  <polyline points="16 18 22 12 16 6"></polyline>
-                  <polyline points="8 6 2 12 8 18"></polyline>
-                </svg>
-              </div>
-              <div class="floating-badge-text">
-                <strong>Modern Web &amp; UI</strong>
-                <span>HTML, CSS &amp; Figma</span>
-              </div>
+              <img src="assets/profile.jpeg" alt="Tehreem Fatima - Software Engineering Student" class="profile-img" onerror="this.onerror=null; this.parentElement.classList.add('avatar-fallback'); this.style.display='none';">
             </div>
           </div>
         </div>
-
       </div>
     </div>
   </section>
@@ -225,7 +191,7 @@
           </p>
 
           <p class="about-paragraph">
-            Alongside coding, I place high value on software project management and requirements engineering. Serving as Project Manager and Team Lead for our university Software Project Management course term project, I authored our formal Project Charter (v1.1) and a 28-requirement SRS (IEEE 830), practicing Earned Value Management (EVM) equations and structured WBS scheduling.
+            Alongside coding, I place high value on software project management and requirements engineering. As Project Manager and Team Lead for our university Software Project Management term project, I led a 4-member team and authored our formal Project Charter (v1.1) and a 28-requirement SRS (IEEE 830), practicing Earned Value Management (EVM) equations and structured WBS scheduling.
           </p>
 
           <div class="about-highlights-grid">
@@ -331,9 +297,7 @@
           <div style="text-align:right;">
             <span style="display:inline-block;background:var(--bg-subtle);border:1px solid var(--border-light);padding:0.4rem 1rem;border-radius:var(--radius-md);font-weight:700;font-size:0.9rem;color:var(--text-primary);">
               2024 – 2028 (In Progress)
-            </span>
-            <div style="font-size:0.82rem;color:var(--text-muted);margin-top:0.35rem;">Jamshoro, Sindh, Pakistan</div>
-          </div>
+            </span></div>
         </div>
 
         <p style="font-size:0.98rem;line-height:1.7;color:var(--text-secondary);margin-bottom:1.8rem;">
@@ -374,7 +338,7 @@
   </section>
 
   <!-- ==========================================================================
-       SECTION: Technical Skills (Categorized by Realistic Proficiency)
+       SECTION: Technical Skills (Realistic Categorization)
        ========================================================================== -->
   <section class="skills-section" id="skills">
     <div class="container">
@@ -399,19 +363,17 @@
               <span style="font-size:0.75rem;color:var(--primary);font-weight:600;text-transform:uppercase;">Actively Building</span>
             </div>
           </div>
-          <div class="skills-chips-wrapper" style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <div class="skills-chips-wrapper">
             <span class="skill-chip">Flutter</span>
             <span class="skill-chip">Dart</span>
             <span class="skill-chip">HTML5</span>
             <span class="skill-chip">CSS3</span>
             <span class="skill-chip">JavaScript (ES6+)</span>
-            <span class="skill-chip">TypeScript</span>
             <span class="skill-chip">Bootstrap 5</span>
-            <span class="skill-chip">Tailwind CSS</span>
           </div>
         </div>
 
-        <!-- Category 2: Programming & Databases (Academic Coursework) -->
+        <!-- Category 2: Languages & Databases (Coursework & Familiar) -->
         <div class="skill-category-card" style="background:var(--bg-surface);border:1px solid var(--border-light);border-radius:var(--radius-lg);padding:1.8rem;box-shadow:var(--shadow-sm);">
           <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.2rem;">
             <div style="width:40px;height:40px;border-radius:10px;background:var(--primary-light);display:flex;align-items:center;justify-content:center;color:var(--primary);">
@@ -419,16 +381,18 @@
             </div>
             <div>
               <h3 style="font-size:1.15rem;font-weight:700;">Languages &amp; DBs</h3>
-              <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;">Coursework &amp; Practice</span>
+              <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;">Coursework &amp; Familiar</span>
             </div>
           </div>
-          <div class="skills-chips-wrapper" style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <div class="skills-chips-wrapper">
             <span class="skill-chip">Python</span>
             <span class="skill-chip">C++</span>
             <span class="skill-chip">SQL</span>
             <span class="skill-chip">PostgreSQL</span>
             <span class="skill-chip">SQLite</span>
             <span class="skill-chip">MySQL</span>
+            <span class="skill-chip">TypeScript (Basics)</span>
+            <span class="skill-chip">Tailwind CSS (Basics)</span>
           </div>
         </div>
 
@@ -436,14 +400,14 @@
         <div class="skill-category-card" style="background:var(--bg-surface);border:1px solid var(--border-light);border-radius:var(--radius-lg);padding:1.8rem;box-shadow:var(--shadow-sm);">
           <div style="display:flex;align-items:center;gap:0.75rem;margin-bottom:1.2rem;">
             <div style="width:40px;height:40px;border-radius:10px;background:var(--primary-light);display:flex;align-items:center;justify-content:center;color:var(--primary);">
-              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1-2-2 2 2 0 0 1 2-2h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 0 1 0-2.83 2 2 0 0 1 2.83 0l.06.06a1.65 1.65 0 0 0 1.82.33H9a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 2-2 2 2 0 0 1 2 2v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 0 1 2.83 0 2 2 0 0 1 0 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
+              <svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 0 1 0 2.83 2 2 0 0 1-2.83 0l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-2 2 2 2 0 0 1-2-2v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 0 1-2.83 0 2 2 0 0 1 0-2.83l.06-.06a1.65 1.65 0 0 0-.33 1.82V9a1.65 1.65 0 0 0 1.51 1H21a2 2 0 0 1 2 2 2 2 0 0 1-2 2h-.09a1.65 1.65 0 0 0-1.51 1z"></path></svg>
             </div>
             <div>
               <h3 style="font-size:1.15rem;font-weight:700;">UI/UX &amp; Tools</h3>
               <span style="font-size:0.75rem;color:var(--text-muted);font-weight:600;text-transform:uppercase;">Daily Tooling</span>
             </div>
           </div>
-          <div class="skills-chips-wrapper" style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <div class="skills-chips-wrapper">
             <span class="skill-chip">Figma</span>
             <span class="skill-chip">Git</span>
             <span class="skill-chip">GitHub</span>
@@ -464,7 +428,7 @@
               <span style="font-size:0.75rem;color:var(--primary);font-weight:600;text-transform:uppercase;">Academic Leadership</span>
             </div>
           </div>
-          <div class="skills-chips-wrapper" style="display:flex;flex-wrap:wrap;gap:0.5rem;">
+          <div class="skills-chips-wrapper">
             <span class="skill-chip">Project Charter</span>
             <span class="skill-chip">SRS (IEEE 830)</span>
             <span class="skill-chip">WBS Creation</span>
@@ -493,11 +457,10 @@
 
       <!-- Category Filter Tabs -->
       <div class="project-filters">
-        <button class="filter-btn active" data-filter="all">All Projects (7)</button>
+        <button class="filter-btn active" data-filter="all">All Projects (6)</button>
         <button class="filter-btn" data-filter="mobile">Mobile Apps (2)</button>
         <button class="filter-btn" data-filter="web">Web Platforms (3)</button>
         <button class="filter-btn" data-filter="pm">Software PM (1)</button>
-        <button class="filter-btn" data-filter="crypto">Security (1)</button>
       </div>
 
       <div class="projects-grid">
@@ -505,13 +468,12 @@
         <!-- Project 1: AI-Enabled Project Tracking System (SPM Case Study) -->
         <article class="project-card" data-category="pm web">
           <div class="project-media">
-            <div class="project-badge-corner" style="background:#d97706;color:#ffffff;font-size:0.7rem;font-weight:700;padding:4px 10px;border-radius:4px;position:absolute;top:12px;left:12px;z-index:2;">
+            <div class="project-badge-corner" style="background:#d97706;color:#ffffff;">
               ACADEMIC SPM CASE STUDY • ROLE: PROJECT MANAGER
             </div>
-            <!-- Clean Requirements Architecture Mockup -->
             <div class="project-mockup" style="padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg, #1e293b, #0f172a);color:#f8fafc;">
-              <div class="mockup-top" style="display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:8px;">
-                <span style="font-size:0.75rem;font-weight:700;color:#38bdf8;">Approved Charter v1.1 &amp; SRS Specification</span>
+              <div class="mockup-top" style="border-bottom:1px solid rgba(255,255,255,0.1);padding-bottom:8px;">
+                <span style="font-size:0.75rem;font-weight:700;color:#38bdf8;">Authored Charter v1.1 &amp; SRS Specification</span>
                 <span style="font-size:0.7rem;background:rgba(56,189,248,0.15);color:#38bdf8;padding:2px 8px;border-radius:12px;">Team of 4</span>
               </div>
               <div style="margin:12px 0;">
@@ -533,7 +495,7 @@
               Automated System for Project Tracking &amp; Information Management (AI-Enabled)
             </h3>
             <p class="project-desc">
-              Academic software engineering case study for the Software Project Management course (FET, University of Sindh). Directed a 4-member student team to research, author, and specify a complete software architecture for an AI-enabled enterprise project tracking platform.
+              Academic software engineering case study for the Software Project Management course (FET, University of Sindh). Led a 4-member student team to research, author, and specify a complete software architecture for an AI-enabled enterprise project tracking platform.
             </p>
             <ul class="project-features">
               <li>
@@ -558,7 +520,7 @@
             </div>
             <div class="project-links">
               <button class="btn btn-primary btn-sm view-project-btn" data-project-id="projecttracker">View SRS &amp; Details</button>
-              <a href="https://github.com/tehreemfatima2005/ai-project-tracking-system" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+              <a href="https://github.com/tehreemfatima2005?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Profile</a>
             </div>
           </div>
         </article>
@@ -567,7 +529,7 @@
         <article class="project-card" data-category="mobile">
           <div class="project-media">
             <div class="project-mockup" style="padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg, #1e3a34, #0f2420);color:#f8fafc;">
-              <div class="mockup-top" style="display:flex;justify-content:space-between;align-items:center;">
+              <div class="mockup-top">
                 <span style="font-size:0.75rem;font-weight:700;color:#6ee7b7;">Flutter Material 3 UI</span>
                 <span style="font-size:0.7rem;background:rgba(110,231,183,0.15);color:#6ee7b7;padding:2px 8px;border-radius:12px;">Mobile App</span>
               </div>
@@ -582,7 +544,7 @@
                 </div>
               </div>
               <div style="font-size:0.7rem;color:#a7f3d0;">
-                Persistent Local SQLite Storage &bull; Zero Lag
+                Persistent Local SQLite Storage &bull; Offline Functionality
               </div>
             </div>
           </div>
@@ -598,7 +560,7 @@
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                Local SQLite database caching ensuring fast offline access and zero data loss.
+                Local SQLite database caching ensuring fast offline access and reliable state persistence.
               </li>
             </ul>
             <div class="project-tech-stack">
@@ -609,7 +571,7 @@
             </div>
             <div class="project-links">
               <button class="btn btn-primary btn-sm view-project-btn" data-project-id="taskmanager">Details</button>
-              <a href="https://github.com/tehreemfatima2005/task-manager-app" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+              <a href="https://github.com/tehreemfatima2005?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Profile</a>
             </div>
           </div>
         </article>
@@ -647,7 +609,7 @@
             </div>
             <div class="project-links">
               <button class="btn btn-primary btn-sm view-project-btn" data-project-id="analogclock">Details</button>
-              <a href="https://github.com/tehreemfatima2005/interactive-analog-clock" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+              <a href="https://github.com/tehreemfatima2005?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Profile</a>
             </div>
           </div>
         </article>
@@ -656,7 +618,7 @@
         <article class="project-card" data-category="mobile">
           <div class="project-media">
             <div class="project-mockup" style="padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg, #182635, #0d1520);color:#f8fafc;">
-              <div class="mockup-top" style="display:flex;justify-content:space-between;align-items:center;">
+              <div class="mockup-top">
                 <span style="font-size:0.75rem;font-weight:700;color:#38bdf8;">Camera Stream Engine</span>
                 <span style="font-size:0.7rem;background:rgba(56,189,248,0.15);color:#38bdf8;padding:2px 8px;border-radius:12px;">Flutter Utility</span>
               </div>
@@ -679,7 +641,7 @@
             <ul class="project-features">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                Sub-second camera feed QR code recognition using Flutter <code>mobile_scanner</code>.
+                Fast camera feed QR code recognition using Flutter <code>mobile_scanner</code> package.
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -694,7 +656,7 @@
             </div>
             <div class="project-links">
               <button class="btn btn-primary btn-sm view-project-btn" data-project-id="qrcodescanner">Details</button>
-              <a href="https://github.com/tehreemfatima2005/flutter-qr-scanner" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+              <a href="https://github.com/tehreemfatima2005?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Profile</a>
             </div>
           </div>
         </article>
@@ -703,7 +665,7 @@
         <article class="project-card" data-category="web">
           <div class="project-media">
             <div class="project-mockup" style="padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg, #2d3748, #1a202c);color:#f8fafc;">
-              <div class="mockup-top" style="display:flex;justify-content:space-between;align-items:center;">
+              <div class="mockup-top">
                 <span style="font-size:0.75rem;font-weight:700;color:#cbd5e1;">FET Academic Portal</span>
                 <span style="font-size:0.7rem;background:rgba(255,255,255,0.1);color:#e2e8f0;padding:2px 8px;border-radius:12px;">Responsive Web</span>
               </div>
@@ -728,7 +690,7 @@
             <ul class="project-features">
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                Mobile-first responsive layout customized for FET departmental departments.
+                Mobile-first responsive layout customized for FET departmental directories.
               </li>
               <li>
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
@@ -743,7 +705,7 @@
             </div>
             <div class="project-links">
               <button class="btn btn-primary btn-sm view-project-btn" data-project-id="fetwebsite">Details</button>
-              <a href="https://github.com/tehreemfatima2005/fet-academic-portal" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+              <a href="https://github.com/tehreemfatima2005?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Profile</a>
             </div>
           </div>
         </article>
@@ -752,7 +714,7 @@
         <article class="project-card" data-category="web">
           <div class="project-media">
             <div class="project-mockup" style="padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg, #3b2d20, #221a12);color:#f8fafc;">
-              <div class="mockup-top" style="display:flex;justify-content:space-between;align-items:center;">
+              <div class="mockup-top">
                 <span style="font-size:0.75rem;font-weight:700;color:#fdba74;">Dining UI/UX Concept</span>
                 <span style="font-size:0.7rem;background:rgba(253,186,116,0.15);color:#fdba74;padding:2px 8px;border-radius:12px;">Figma to Code</span>
               </div>
@@ -772,7 +734,7 @@
             </div>
           </div>
           <div class="project-content">
-            <h3 class="project-title">Restaurant Website (UI/UX)</h3>
+            <h3 class="project-title">FOODLY EVERAFTER</h3>
             <p class="project-desc">
               Visual dining landing page designed initially as an interactive prototype in Figma and implemented in responsive HTML5, modern CSS3, and JavaScript with interactive menu filtering.
             </p>
@@ -794,58 +756,10 @@
             </div>
             <div class="project-links">
               <button class="btn btn-primary btn-sm view-project-btn" data-project-id="restaurantui">Details</button>
-              <a href="https://github.com/tehreemfatima2005/restaurant-website-uiux" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
+              <a href="https://github.com/tehreemfatima2005?tab=repositories" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Profile</a>
             </div>
           </div>
         </article>
-
-        <!-- Project 7: Secure Vault -->
-        <article class="project-card" data-category="crypto">
-          <div class="project-media">
-            <div class="project-mockup" style="padding:1.4rem;display:flex;flex-direction:column;justify-content:space-between;background:linear-gradient(135deg, #1e1e2d, #0d0d17);color:#f8fafc;">
-              <div class="mockup-top" style="display:flex;justify-content:space-between;align-items:center;">
-                <span style="font-size:0.75rem;font-weight:700;color:#a78bfa;">Cryptographic Storage Prototype</span>
-                <span style="font-size:0.7rem;background:rgba(167,139,250,0.15);color:#a78bfa;padding:2px 8px;border-radius:12px;">In Active Dev</span>
-              </div>
-              <div style="margin:10px 0;font-family:var(--font-mono);font-size:0.75rem;color:#cbd5e1;background:rgba(255,255,255,0.05);padding:8px;border-radius:6px;">
-                <code>AES-256-GCM + PBKDF2</code><br>
-                <span style="color:#a78bfa;">600,000 Iterations (OWASP Standard)</span>
-              </div>
-              <div style="font-size:0.7rem;color:#94a3b8;">
-                Authenticated Encryption &bull; Zero Plaintext Exposure
-              </div>
-            </div>
-          </div>
-          <div class="project-content">
-            <h3 class="project-title">
-              Secure Vault <span style="font-size:0.75rem;color:var(--primary);font-weight:700;">(In Active Development)</span>
-            </h3>
-            <p class="project-desc">
-              Client-side encrypted credential store prototype designed with Python cryptography. Uses AES-256-GCM authenticated encryption and PBKDF2-HMAC-SHA256 with 600,000 iterations in alignment with current OWASP recommendations.
-            </p>
-            <ul class="project-features">
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                PBKDF2-HMAC-SHA256 key derivation with 600,000 rounds adhering to OWASP rules.
-              </li>
-              <li>
-                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><polyline points="20 6 9 17 4 12"></polyline></svg>
-                PostgreSQL relational schema storing only encrypted ciphertext and unique salts.
-              </li>
-            </ul>
-            <div class="project-tech-stack">
-              <span class="tech-chip">Python</span>
-              <span class="tech-chip">AES-256-GCM</span>
-              <span class="tech-chip">PBKDF2</span>
-              <span class="tech-chip">PostgreSQL</span>
-            </div>
-            <div class="project-links">
-              <button class="btn btn-primary btn-sm view-project-btn" data-project-id="securevault">Details</button>
-              <a href="https://github.com/tehreemfatima2005/secure-vault-crypto" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">GitHub Repo</a>
-            </div>
-          </div>
-        </article>
-
       </div>
     </div>
   </section>
@@ -863,7 +777,7 @@
         </p>
       </div>
 
-      <div class="certifications-grid" style="display:grid;grid-template-columns:repeat(auto-fit, minmax(320px, 1fr));gap:2rem;">
+      <div class="certifications-grid">
         
         <!-- Credential 1: Google AI Professional Certificate -->
         <div class="cert-card featured" style="background:var(--bg-surface);border:2px solid var(--primary);border-radius:var(--radius-xl);padding:2rem;box-shadow:var(--shadow-md);">
@@ -905,7 +819,7 @@
             </ul>
           </div>
 
-          <a href="https://coursera.org/verify/KF1U396GWSE6" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">
+          <a href="https://coursera.org/verify/professional-cert/KF1U396GWSE6" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm" style="width:100%;justify-content:center;">
             <span>Verify on Coursera</span>
             <svg viewBox="0 0 24 24" width="16" height="16" fill="none" stroke="currentColor" stroke-width="2"><path d="M18 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V8a2 2 0 0 1 2-2h6"></path><polyline points="15 3 21 3 21 9"></polyline><line x1="10" y1="14" x2="21" y2="3"></line></svg>
           </a>
@@ -965,7 +879,7 @@
           </p>
 
           <p style="font-size:0.92rem;line-height:1.65;color:var(--text-secondary);">
-            Appointed by course faculty to lead a 4-member student engineering team (Tehreem Fatima, Syeda Midha, Hamna Khan, Aaliyan) to draft, baseline, and present the approved Project Charter (v1.1) and 28-requirement SRS specification for the course flagship project.
+            Led a 4-member student engineering team to draft, baseline, and present the Project Charter (v1.1) and 28-requirement SRS specification for the course flagship project.
           </p>
         </div>
 
@@ -1010,20 +924,6 @@
               <button class="copy-btn" data-clipboard-text="fatimatehreem2005@gmail.com" title="Copy email address">
                 Copy
               </button>
-            </div>
-
-            <!-- Location -->
-            <div class="contact-method-item">
-              <div class="method-icon">
-                <svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="2">
-                  <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path>
-                  <circle cx="12" cy="10" r="3"></circle>
-                </svg>
-              </div>
-              <div class="method-details">
-                <h4>Location</h4>
-                <span>Jamshoro / Hyderabad, Sindh, Pakistan</span>
-              </div>
             </div>
 
             <!-- GitHub -->
@@ -1100,7 +1000,7 @@
     <div class="container footer-container">
       <div class="footer-bottom">
         <p class="copyright">
-          &copy; 2026 Tehreem Fatima &bull; Software Engineering Student • Faculty of Engineering &amp; Technology (FET), University of Sindh.
+          &copy; All Rights Reserved | Tehreem Fatima 
         </p>
         <div class="footer-social-links">
           <a href="https://github.com/tehreemfatima2005" target="_blank" rel="noopener noreferrer" aria-label="GitHub">GitHub</a>
@@ -1137,8 +1037,8 @@
         <h4 style="font-size:0.95rem;font-weight:700;color:var(--text-primary);margin-bottom:0.5rem;">Technologies</h4>
         <div id="modal-project-tech" class="project-tech-stack" style="margin-bottom:1.5rem;"></div>
         <div style="display:flex;gap:1rem;">
-          <a href="https://github.com/tehreemfatima2005" target="_blank" rel="noopener noreferrer" id="modal-project-github" class="btn btn-primary" style="flex:1;justify-content:center;">
-            View Code on GitHub
+          <a href="https://github.com/tehreemfatima2005?tab=repositories" target="_blank" rel="noopener noreferrer" id="modal-project-github" class="btn btn-primary" style="flex:1;justify-content:center;">
+            View Repositories on GitHub
           </a>
         </div>
       </div>
@@ -1167,9 +1067,10 @@
               <h2 style="font-size:1.6rem;color:var(--primary);font-weight:800;letter-spacing:-0.02em;">TEHREEM FATIMA</h2>
               <div style="font-size:0.95rem;font-weight:700;color:var(--text-primary);margin-bottom:0.25rem;">Software Engineering Student | Flutter &amp; Web Developer</div>
               <div style="font-size:0.82rem;color:var(--text-muted);display:flex;gap:0.8rem;flex-wrap:wrap;">
-                <span>📍 Jamshoro, Sindh, Pakistan</span>
                 <span>✉️ fatimatehreem2005@gmail.com</span>
                 <span>💻 github.com/tehreemfatima2005</span>
+                <span>linkedin.com/in/tehreem-fatima-b85a98349</span>
+
               </div>
             </div>
           </div>
@@ -1188,19 +1089,18 @@
 
           <h3 style="font-size:1rem;text-transform:uppercase;color:var(--primary);border-bottom:1px solid var(--border-light);padding-bottom:0.25rem;margin-bottom:0.6rem;">Technical Skills</h3>
           <p style="font-size:0.85rem;line-height:1.6;margin-bottom:1rem;">
-            <strong>Mobile &amp; Frontend:</strong> Flutter, Dart (Android Development), HTML5, CSS3, JavaScript (ES6+), TypeScript, Bootstrap 5, Tailwind CSS.<br>
-            <strong>Programming &amp; Databases:</strong> Python, C++, SQL, PostgreSQL, SQLite, MySQL.<br>
+            <strong>Mobile &amp; Frontend:</strong> Flutter, Dart (Android Development), HTML5, CSS3, JavaScript (ES6+), Bootstrap 5.<br>
+            <strong>Languages &amp; DBs:</strong> Python, C++, SQL, PostgreSQL, SQLite, MySQL, TypeScript (Basics), Tailwind CSS (Basics).<br>
             <strong>Tools &amp; UI/UX:</strong> Figma, Git, GitHub, VS Code, Android Studio, Chrome DevTools.<br>
             <strong>Methodologies:</strong> SRS Requirements (IEEE 830), Project Charter, WBS &amp; Gantt Scheduling, EVM Equations, Agile/Scrum.
           </p>
 
           <h3 style="font-size:1rem;text-transform:uppercase;color:var(--primary);border-bottom:1px solid var(--border-light);padding-bottom:0.25rem;margin-bottom:0.6rem;">Featured Projects</h3>
           <div style="margin-bottom:0.8rem;font-size:0.85rem;">
-            <strong>AI-Enabled Project Tracking System (SPM Academic Project):</strong> Role: Project Manager &amp; Team Lead (Team of 4). Authored approved Project Charter (v1.1), 28-requirement SRS (FR-01 to FR-28), WBS, 7-week Gantt schedule, and EVM formulas.<br>
+            <strong>AI-Enabled Project Tracking System (SPM Academic Project):</strong> Role: Project Manager &amp; Team Lead (Team of 4). Authored Project Charter (v1.1), 28-requirement SRS (FR-01 to FR-28), WBS, 7-week Gantt schedule, and EVM formulas.<br>
             <strong>Task Manager App:</strong> Built responsive mobile task organizer with Flutter, Dart, SQLite, and priority classification.<br>
             <strong>Interactive Analog Clock:</strong> Implemented real-time HTML5 Canvas clock using trigonometry degree calculations and digital time sync.<br>
             <strong>FET Academic Web Portal:</strong> Engineered responsive departmental web portal with Bootstrap 5, faculty directory, and syllabi.<br>
-            <strong>Secure Vault:</strong> Developing encrypted credential store using AES-256-GCM and PBKDF2 with 600,000 iterations (OWASP standard).
           </div>
 
           <h3 style="font-size:1rem;text-transform:uppercase;color:var(--primary);border-bottom:1px solid var(--border-light);padding-bottom:0.25rem;margin-bottom:0.6rem;">Verified Certifications</h3>
